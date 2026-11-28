@@ -1,6 +1,26 @@
 {
-    "siteCount": 202460,
+    "siteCount": 202497,
     "recentlyMoved": [
+        {
+            "domain_name": "www.crunchylemons.com",
+            "destination": "Kinsta",
+            "date": "2026-11-28 20:19:23"
+        },
+        {
+            "domain_name": "antlersrest.com",
+            "destination": "Digital Ocean",
+            "date": "2026-11-28 20:14:39"
+        },
+        {
+            "domain_name": "actionscenemedia.com",
+            "destination": "Namecheap",
+            "date": "2026-11-28 19:46:15"
+        },
+        {
+            "domain_name": "2healthnuts.com",
+            "destination": "Kinsta",
+            "date": "2026-11-28 19:28:47"
+        },
         {
             "domain_name": "sunstoppersmatthews.com",
             "destination": "Hostinger",
@@ -452,11 +472,6 @@
             "date": "2026-11-26 16:24:03"
         },
         {
-            "domain_name": "hexa-insurance.com",
-            "destination": "Pressable",
-            "date": "2026-11-26 16:19:34"
-        },
-        {
             "domain_name": "smoothrockfalls.ca",
             "destination": "Kinsta",
             "date": "2026-11-26 16:16:58"
@@ -477,11 +492,6 @@
             "date": "2026-11-26 16:10:54"
         },
         {
-            "domain_name": "www.eastvillagetax.com",
-            "destination": "Kinsta",
-            "date": "2026-11-26 16:07:37"
-        },
-        {
             "domain_name": "www.nelljredfieldfoundation.org",
             "destination": "Kinsta",
             "date": "2026-11-26 16:06:16"
@@ -490,16 +500,6 @@
             "domain_name": "buzzfarmers.com",
             "destination": "Hostinger",
             "date": "2026-11-26 16:02:16"
-        },
-        {
-            "domain_name": "audiencepoint.com",
-            "destination": "Kinsta",
-            "date": "2026-11-26 15:56:27"
-        },
-        {
-            "domain_name": "www.diavolapizzeria.com",
-            "destination": "Pressable",
-            "date": "2026-11-26 15:49:59"
         }
     ],
     "dailyMovedStat": {
@@ -1304,15 +1304,15 @@
     },
     "topDestinationHosts": {
         "Pressable": 16241,
-        "Kinsta": 13704,
+        "Kinsta": 13707,
         "SiteGround": 8544,
-        "Digital Ocean": 8258,
+        "Digital Ocean": 8260,
         "Hostinger": 6793,
         "Bluehost": 4968,
         "GoDaddy": 2030,
         "OVH": 1870,
         "BigScoots": 1445,
-        "Namecheap": 1117,
+        "Namecheap": 1118,
         "Liquid Web": 1008,
         "WordPress.com": 896,
         "GridPane": 835,
