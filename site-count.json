@@ -1,6 +1,11 @@
 {
-    "siteCount": 202537,
+    "siteCount": 202542,
     "recentlyMoved": [
+        {
+            "domain_name": "www.deborahgeiger.com",
+            "destination": "Hostinger",
+            "date": "2026-11-29 08:13:59"
+        },
         {
             "domain_name": "partyperfectorlandoblog.com",
             "destination": "BigScoots",
@@ -495,11 +500,6 @@
             "domain_name": "imcalhsa.org",
             "destination": "Digital Ocean",
             "date": "2026-11-26 20:18:55"
-        },
-        {
-            "domain_name": "phoenixmichele.com",
-            "destination": "BigScoots",
-            "date": "2026-11-26 19:58:11"
         }
     ],
     "dailyMovedStat": {
@@ -1308,7 +1308,7 @@
         "Kinsta": 13715,
         "SiteGround": 8544,
         "Digital Ocean": 8261,
-        "Hostinger": 6794,
+        "Hostinger": 6795,
         "Bluehost": 4968,
         "GoDaddy": 2030,
         "OVH": 1870,
