@@ -1,6 +1,11 @@
 {
-    "siteCount": 202526,
+    "siteCount": 202527,
     "recentlyMoved": [
+        {
+            "domain_name": "nsconcepts.com.au",
+            "destination": "Digital Ocean",
+            "date": "2026-11-29 01:42:49"
+        },
         {
             "domain_name": "unionhotel.net",
             "destination": "Kinsta",
@@ -495,11 +500,6 @@
             "domain_name": "abbistevensonmortgages.ca",
             "destination": "Hostinger",
             "date": "2026-11-26 19:13:45"
-        },
-        {
-            "domain_name": "unioncountydarbytwp.com",
-            "destination": "InMotion Hosting",
-            "date": "2026-11-26 17:31:21"
         }
     ],
     "dailyMovedStat": {
@@ -1307,7 +1307,7 @@
         "Pressable": 16241,
         "Kinsta": 13715,
         "SiteGround": 8544,
-        "Digital Ocean": 8260,
+        "Digital Ocean": 8261,
         "Hostinger": 6794,
         "Bluehost": 4968,
         "GoDaddy": 2030,
