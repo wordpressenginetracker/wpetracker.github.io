@@ -1,6 +1,11 @@
 {
-    "siteCount": 202637,
+    "siteCount": 202642,
     "recentlyMoved": [
+        {
+            "domain_name": "vibecalifornia.com",
+            "destination": "Hostinger",
+            "date": "2026-11-29 21:49:23"
+        },
         {
             "domain_name": "hypecannabis.co",
             "destination": "Hostinger",
@@ -490,11 +495,6 @@
             "domain_name": "kolbelectric.com",
             "destination": "Kinsta",
             "date": "2026-11-27 04:19:32"
-        },
-        {
-            "domain_name": "gourmand.no",
-            "destination": "Digital Ocean",
-            "date": "2026-11-27 04:15:39"
         },
         {
             "domain_name": "www.civilgroup.com.au",
@@ -1308,7 +1308,7 @@
         "Kinsta": 13715,
         "SiteGround": 8544,
         "Digital Ocean": 8262,
-        "Hostinger": 6796,
+        "Hostinger": 6797,
         "Bluehost": 4969,
         "GoDaddy": 2030,
         "OVH": 1870,
