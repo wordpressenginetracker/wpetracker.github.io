@@ -1,6 +1,11 @@
 {
-    "siteCount": 202542,
+    "siteCount": 202548,
     "recentlyMoved": [
+        {
+            "domain_name": "treatments.samadiandds.com",
+            "destination": "Bluehost",
+            "date": "2026-11-29 09:23:51"
+        },
         {
             "domain_name": "www.deborahgeiger.com",
             "destination": "Hostinger",
@@ -495,11 +500,6 @@
             "domain_name": "dmeacademy.com",
             "destination": "Hostinger",
             "date": "2026-11-26 20:36:52"
-        },
-        {
-            "domain_name": "imcalhsa.org",
-            "destination": "Digital Ocean",
-            "date": "2026-11-26 20:18:55"
         }
     ],
     "dailyMovedStat": {
@@ -1309,7 +1309,7 @@
         "SiteGround": 8544,
         "Digital Ocean": 8261,
         "Hostinger": 6795,
-        "Bluehost": 4968,
+        "Bluehost": 4969,
         "GoDaddy": 2030,
         "OVH": 1870,
         "BigScoots": 1446,
