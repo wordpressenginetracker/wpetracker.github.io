@@ -1,6 +1,11 @@
 {
-    "siteCount": 202700,
+    "siteCount": 202708,
     "recentlyMoved": [
+        {
+            "domain_name": "deliverai.in",
+            "destination": "WordPress.com",
+            "date": "2026-11-30 09:28:32"
+        },
         {
             "domain_name": "1tech.co.nz",
             "destination": "Hostinger",
@@ -485,11 +490,6 @@
             "domain_name": "bottomlinebookkeeping.org",
             "destination": "Kinsta",
             "date": "2026-11-27 12:13:28"
-        },
-        {
-            "domain_name": "gamedev.gg",
-            "destination": "Hostinger",
-            "date": "2026-11-27 11:48:22"
         },
         {
             "domain_name": "gearbroz.com",
@@ -1316,7 +1316,7 @@
         "BigScoots": 1447,
         "Namecheap": 1131,
         "Liquid Web": 1009,
-        "WordPress.com": 898,
+        "WordPress.com": 899,
         "GridPane": 835,
         "InMotion Hosting": 665,
         "IONOS": 626,
