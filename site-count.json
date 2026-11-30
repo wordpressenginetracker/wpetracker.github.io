@@ -1,6 +1,11 @@
 {
-    "siteCount": 202817,
+    "siteCount": 202819,
     "recentlyMoved": [
+        {
+            "domain_name": "escape2blisstravel.com",
+            "destination": "OVH",
+            "date": "2026-11-30 21:43:07"
+        },
         {
             "domain_name": "baseball-connect.com",
             "destination": "Bluehost",
@@ -495,11 +500,6 @@
             "domain_name": "agolix.com",
             "destination": "Kinsta",
             "date": "2026-11-27 15:40:18"
-        },
-        {
-            "domain_name": "parametricaudio.io",
-            "destination": "Hostinger",
-            "date": "2026-11-27 15:11:24"
         }
     ],
     "dailyMovedStat": {
@@ -1312,7 +1312,7 @@
         "Hostinger": 6799,
         "Bluehost": 4970,
         "GoDaddy": 2030,
-        "OVH": 1871,
+        "OVH": 1872,
         "BigScoots": 1447,
         "Namecheap": 1133,
         "Liquid Web": 1009,
