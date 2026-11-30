@@ -1,6 +1,11 @@
 {
-    "siteCount": 202755,
+    "siteCount": 202766,
     "recentlyMoved": [
+        {
+            "domain_name": "lisagolden.com",
+            "destination": "DreamHost",
+            "date": "2026-11-30 16:36:27"
+        },
         {
             "domain_name": "eseconsulting.com.au",
             "destination": "Kinsta",
@@ -495,11 +500,6 @@
             "domain_name": "tappmechanical.com",
             "destination": "Hostinger",
             "date": "2026-11-27 13:02:40"
-        },
-        {
-            "domain_name": "charliemybear.com",
-            "destination": "OVH",
-            "date": "2026-11-27 12:17:35"
         }
     ],
     "dailyMovedStat": {
@@ -1320,7 +1320,7 @@
         "GridPane": 835,
         "InMotion Hosting": 665,
         "IONOS": 626,
-        "DreamHost": 601,
+        "DreamHost": 602,
         "Hetzner Online": 586,
         "Elementor Hosting": 584,
         "A2 Hosting": 494,
