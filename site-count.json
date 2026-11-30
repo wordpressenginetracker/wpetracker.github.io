@@ -1,6 +1,21 @@
 {
-    "siteCount": 202642,
+    "siteCount": 202662,
     "recentlyMoved": [
+        {
+            "domain_name": "biggerpicturepainting.com",
+            "destination": "WordPress.com",
+            "date": "2026-11-30 00:27:23"
+        },
+        {
+            "domain_name": "www.bluelinearts.org",
+            "destination": "Liquid Web",
+            "date": "2026-11-29 23:25:34"
+        },
+        {
+            "domain_name": "andesroof.com",
+            "destination": "Kinsta",
+            "date": "2026-11-29 23:24:18"
+        },
         {
             "domain_name": "vibecalifornia.com",
             "destination": "Hostinger",
@@ -485,21 +500,6 @@
             "domain_name": "ytteroykylling.no",
             "destination": "Digital Ocean",
             "date": "2026-11-27 04:38:38"
-        },
-        {
-            "domain_name": "berikafood.no",
-            "destination": "Digital Ocean",
-            "date": "2026-11-27 04:37:59"
-        },
-        {
-            "domain_name": "kolbelectric.com",
-            "destination": "Kinsta",
-            "date": "2026-11-27 04:19:32"
-        },
-        {
-            "domain_name": "www.civilgroup.com.au",
-            "destination": "Pressable",
-            "date": "2026-11-27 03:25:06"
         }
     ],
     "dailyMovedStat": {
@@ -1306,7 +1306,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16241,
-        "Kinsta": 13715,
+        "Kinsta": 13716,
         "SiteGround": 8544,
         "Digital Ocean": 8262,
         "Hostinger": 6797,
@@ -1315,8 +1315,8 @@
         "OVH": 1870,
         "BigScoots": 1447,
         "Namecheap": 1128,
-        "Liquid Web": 1008,
-        "WordPress.com": 897,
+        "Liquid Web": 1009,
+        "WordPress.com": 898,
         "GridPane": 835,
         "InMotion Hosting": 664,
         "IONOS": 626,
