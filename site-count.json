@@ -1,6 +1,21 @@
 {
-    "siteCount": 202662,
+    "siteCount": 202678,
     "recentlyMoved": [
+        {
+            "domain_name": "dragonlanes.com",
+            "destination": "InMotion Hosting",
+            "date": "2026-11-30 01:37:08"
+        },
+        {
+            "domain_name": "treelinerentals.com",
+            "destination": "Digital Ocean",
+            "date": "2026-11-30 01:16:44"
+        },
+        {
+            "domain_name": "www.westberkshireheritage.org",
+            "destination": "Kinsta",
+            "date": "2026-11-30 00:41:13"
+        },
         {
             "domain_name": "biggerpicturepainting.com",
             "destination": "WordPress.com",
@@ -485,21 +500,6 @@
             "domain_name": "reynolds.pics",
             "destination": "Hostinger",
             "date": "2026-11-27 08:05:28"
-        },
-        {
-            "domain_name": "hillsideswimschool.com",
-            "destination": "Bluehost",
-            "date": "2026-11-27 07:34:19"
-        },
-        {
-            "domain_name": "stateline-services.com",
-            "destination": "Kinsta",
-            "date": "2026-11-27 04:59:51"
-        },
-        {
-            "domain_name": "ytteroykylling.no",
-            "destination": "Digital Ocean",
-            "date": "2026-11-27 04:38:38"
         }
     ],
     "dailyMovedStat": {
@@ -1306,9 +1306,9 @@
     },
     "topDestinationHosts": {
         "Pressable": 16241,
-        "Kinsta": 13716,
+        "Kinsta": 13717,
         "SiteGround": 8544,
-        "Digital Ocean": 8262,
+        "Digital Ocean": 8263,
         "Hostinger": 6797,
         "Bluehost": 4969,
         "GoDaddy": 2030,
@@ -1318,7 +1318,7 @@
         "Liquid Web": 1009,
         "WordPress.com": 898,
         "GridPane": 835,
-        "InMotion Hosting": 664,
+        "InMotion Hosting": 665,
         "IONOS": 626,
         "DreamHost": 601,
         "Hetzner Online": 586,
