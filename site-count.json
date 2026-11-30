@@ -1,6 +1,11 @@
 {
-    "siteCount": 202678,
+    "siteCount": 202683,
     "recentlyMoved": [
+        {
+            "domain_name": "mystewardshipadvisor.com",
+            "destination": "Kinsta",
+            "date": "2026-11-30 01:44:50"
+        },
         {
             "domain_name": "dragonlanes.com",
             "destination": "InMotion Hosting",
@@ -495,11 +500,6 @@
             "domain_name": "www.skroofing.com",
             "destination": "Kinsta",
             "date": "2026-11-27 08:18:50"
-        },
-        {
-            "domain_name": "reynolds.pics",
-            "destination": "Hostinger",
-            "date": "2026-11-27 08:05:28"
         }
     ],
     "dailyMovedStat": {
@@ -1306,7 +1306,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16241,
-        "Kinsta": 13717,
+        "Kinsta": 13718,
         "SiteGround": 8544,
         "Digital Ocean": 8263,
         "Hostinger": 6797,
