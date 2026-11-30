@@ -1,6 +1,11 @@
 {
-    "siteCount": 202697,
+    "siteCount": 202700,
     "recentlyMoved": [
+        {
+            "domain_name": "1tech.co.nz",
+            "destination": "Hostinger",
+            "date": "2026-11-30 08:01:20"
+        },
         {
             "domain_name": "nobts-lp.com",
             "destination": "Namecheap",
@@ -495,11 +500,6 @@
             "domain_name": "hivemind3d.io",
             "destination": "Hostinger",
             "date": "2026-11-27 11:37:35"
-        },
-        {
-            "domain_name": "www.wheats.com",
-            "destination": "Kinsta",
-            "date": "2026-11-27 09:02:53"
         }
     ],
     "dailyMovedStat": {
@@ -1309,7 +1309,7 @@
         "Kinsta": 13719,
         "SiteGround": 8544,
         "Digital Ocean": 8263,
-        "Hostinger": 6797,
+        "Hostinger": 6798,
         "Bluehost": 4969,
         "GoDaddy": 2030,
         "OVH": 1870,
