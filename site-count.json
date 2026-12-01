@@ -1,6 +1,11 @@
 {
-    "siteCount": 202827,
+    "siteCount": 202836,
     "recentlyMoved": [
+        {
+            "domain_name": "stolenbooks.pt",
+            "destination": "Hetzner Online",
+            "date": "2026-12-01 00:12:47"
+        },
         {
             "domain_name": "escape2blisstravel.com",
             "destination": "OVH",
@@ -495,11 +500,6 @@
             "domain_name": "egotherapy.org",
             "destination": "IONOS",
             "date": "2026-11-27 16:48:19"
-        },
-        {
-            "domain_name": "agolix.com",
-            "destination": "Kinsta",
-            "date": "2026-11-27 15:40:18"
         }
     ],
     "dailyMovedStat": {
@@ -1322,7 +1322,7 @@
         "InMotion Hosting": 665,
         "IONOS": 626,
         "DreamHost": 603,
-        "Hetzner Online": 586,
+        "Hetzner Online": 587,
         "Elementor Hosting": 584,
         "A2 Hosting": 494,
         "HostGator": 403
