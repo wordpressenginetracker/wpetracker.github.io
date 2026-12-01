@@ -1,6 +1,11 @@
 {
-    "siteCount": 202847,
+    "siteCount": 202852,
     "recentlyMoved": [
+        {
+            "domain_name": "bytownjournals.com",
+            "destination": "Namecheap",
+            "date": "2026-12-01 04:41:05"
+        },
         {
             "domain_name": "jenniferaries.com",
             "destination": "BigScoots",
@@ -495,11 +500,6 @@
             "domain_name": "www.magicplumbing.com",
             "destination": "Digital Ocean",
             "date": "2026-11-28 00:37:22"
-        },
-        {
-            "domain_name": "pureincubationfoundation.org",
-            "destination": "Namecheap",
-            "date": "2026-11-27 23:37:45"
         }
     ],
     "dailyMovedStat": {
@@ -1314,8 +1314,8 @@
         "Bluehost": 4970,
         "GoDaddy": 2030,
         "OVH": 1872,
-        "BigScoots": 1447,
-        "Namecheap": 1133,
+        "BigScoots": 1448,
+        "Namecheap": 1134,
         "Liquid Web": 1009,
         "WordPress.com": 899,
         "GridPane": 835,
