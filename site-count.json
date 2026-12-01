@@ -1,10 +1,15 @@
 {
-    "siteCount": 203106,
+    "siteCount": 203113,
     "recentlyMoved": [
         {
             "domain_name": "tricktrucks.com",
             "destination": "Kinsta",
             "date": "2026-12-01 21:32:30"
+        },
+        {
+            "domain_name": "fan4kids.org",
+            "destination": "Kinsta",
+            "date": "2026-12-01 21:09:56"
         },
         {
             "domain_name": "beyond-networks.com",
@@ -495,11 +500,6 @@
             "domain_name": "www.culturegallery.co",
             "destination": "Namecheap",
             "date": "2026-11-29 13:00:00"
-        },
-        {
-            "domain_name": "treatments.samadiandds.com",
-            "destination": "Bluehost",
-            "date": "2026-11-29 09:23:51"
         }
     ],
     "dailyMovedStat": {
@@ -1307,7 +1307,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16268,
-        "Kinsta": 13729,
+        "Kinsta": 13730,
         "SiteGround": 8544,
         "Digital Ocean": 8274,
         "Hostinger": 6812,
