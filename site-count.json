@@ -1,6 +1,16 @@
 {
-    "siteCount": 202887,
+    "siteCount": 202889,
     "recentlyMoved": [
+        {
+            "domain_name": "whiteandburke.com",
+            "destination": "Pressable",
+            "date": "2026-12-01 09:54:20"
+        },
+        {
+            "domain_name": "famillesenaction.fr",
+            "destination": "Hostinger",
+            "date": "2026-12-01 09:48:00"
+        },
         {
             "domain_name": "www.allthatjazz.in",
             "destination": "Digital Ocean",
@@ -462,11 +472,6 @@
             "date": "2026-11-28 12:22:01"
         },
         {
-            "domain_name": "professionalhousingproviders.com",
-            "destination": "Namecheap",
-            "date": "2026-11-28 12:15:17"
-        },
-        {
             "domain_name": "sellhomesright.com",
             "destination": "Namecheap",
             "date": "2026-11-28 12:10:31"
@@ -495,11 +500,6 @@
             "domain_name": "rumlinins.com",
             "destination": "Pressable",
             "date": "2026-11-28 11:51:34"
-        },
-        {
-            "domain_name": "goldendalegeneralpartners.com",
-            "destination": "Namecheap",
-            "date": "2026-11-28 11:36:38"
         }
     ],
     "dailyMovedStat": {
@@ -1306,11 +1306,11 @@
         "2026-11-30": "202819"
     },
     "topDestinationHosts": {
-        "Pressable": 16241,
+        "Pressable": 16242,
         "Kinsta": 13721,
         "SiteGround": 8544,
         "Digital Ocean": 8270,
-        "Hostinger": 6804,
+        "Hostinger": 6805,
         "Bluehost": 4970,
         "GoDaddy": 2030,
         "OVH": 1872,
