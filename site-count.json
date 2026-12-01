@@ -1,5 +1,5 @@
 {
-    "siteCount": 203021,
+    "siteCount": 203029,
     "recentlyMoved": [
         {
             "domain_name": "dirdim.com",
@@ -10,6 +10,11 @@
             "domain_name": "lighthealth.org",
             "destination": "Kinsta",
             "date": "2026-12-01 17:12:02"
+        },
+        {
+            "domain_name": "ncc-business.com",
+            "destination": "Pressable",
+            "date": "2026-12-01 17:07:15"
         },
         {
             "domain_name": "mcenroevoice.com",
@@ -495,11 +500,6 @@
             "domain_name": "www.yourexteriorpros.net",
             "destination": "Namecheap",
             "date": "2026-11-29 00:53:11"
-        },
-        {
-            "domain_name": "sudinasearch.com",
-            "destination": "Kinsta",
-            "date": "2026-11-29 00:52:01"
         }
     ],
     "dailyMovedStat": {
@@ -1306,7 +1306,7 @@
         "2026-11-30": "202819"
     },
     "topDestinationHosts": {
-        "Pressable": 16265,
+        "Pressable": 16266,
         "Kinsta": 13725,
         "SiteGround": 8544,
         "Digital Ocean": 8271,
