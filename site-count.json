@@ -1,6 +1,11 @@
 {
-    "siteCount": 202836,
+    "siteCount": 202837,
     "recentlyMoved": [
+        {
+            "domain_name": "webbda.com",
+            "destination": "Hostinger",
+            "date": "2026-12-01 01:23:05"
+        },
         {
             "domain_name": "stolenbooks.pt",
             "destination": "Hetzner Online",
@@ -490,11 +495,6 @@
             "domain_name": "thegreyedit.com",
             "destination": "Bluehost",
             "date": "2026-11-27 17:06:26"
-        },
-        {
-            "domain_name": "climateking.com.au",
-            "destination": "Digital Ocean",
-            "date": "2026-11-27 16:54:23"
         },
         {
             "domain_name": "egotherapy.org",
@@ -1310,7 +1310,7 @@
         "Kinsta": 13720,
         "SiteGround": 8544,
         "Digital Ocean": 8264,
-        "Hostinger": 6799,
+        "Hostinger": 6800,
         "Bluehost": 4970,
         "GoDaddy": 2030,
         "OVH": 1872,
