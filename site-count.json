@@ -1,6 +1,21 @@
 {
-    "siteCount": 203029,
+    "siteCount": 203083,
     "recentlyMoved": [
+        {
+            "domain_name": "beyond-networks.com",
+            "destination": "Namecheap",
+            "date": "2026-12-01 20:33:13"
+        },
+        {
+            "domain_name": "www.creativeenergy.com",
+            "destination": "Pressable",
+            "date": "2026-12-01 19:53:16"
+        },
+        {
+            "domain_name": "realifecoop.org",
+            "destination": "InMotion Hosting",
+            "date": "2026-12-01 19:37:04"
+        },
         {
             "domain_name": "dirdim.com",
             "destination": "Kinsta",
@@ -485,21 +500,6 @@
             "domain_name": "www.cadrugdetoxcenter.com",
             "destination": "Namecheap",
             "date": "2026-11-29 03:18:49"
-        },
-        {
-            "domain_name": "nsconcepts.com.au",
-            "destination": "Digital Ocean",
-            "date": "2026-11-29 01:42:49"
-        },
-        {
-            "domain_name": "unionhotel.net",
-            "destination": "Kinsta",
-            "date": "2026-11-29 01:22:11"
-        },
-        {
-            "domain_name": "www.yourexteriorpros.net",
-            "destination": "Namecheap",
-            "date": "2026-11-29 00:53:11"
         }
     ],
     "dailyMovedStat": {
@@ -1306,22 +1306,22 @@
         "2026-11-30": "202819"
     },
     "topDestinationHosts": {
-        "Pressable": 16266,
-        "Kinsta": 13725,
+        "Pressable": 16267,
+        "Kinsta": 13726,
         "SiteGround": 8544,
-        "Digital Ocean": 8271,
+        "Digital Ocean": 8274,
         "Hostinger": 6812,
         "Bluehost": 4971,
         "GoDaddy": 2032,
-        "OVH": 1872,
+        "OVH": 1873,
         "BigScoots": 1448,
-        "Namecheap": 1137,
+        "Namecheap": 1138,
         "Liquid Web": 1010,
         "WordPress.com": 900,
         "GridPane": 835,
-        "InMotion Hosting": 665,
-        "IONOS": 627,
-        "DreamHost": 603,
+        "InMotion Hosting": 667,
+        "IONOS": 628,
+        "DreamHost": 604,
         "Hetzner Online": 588,
         "Elementor Hosting": 584,
         "A2 Hosting": 494,
