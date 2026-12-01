@@ -1,10 +1,35 @@
 {
-    "siteCount": 203083,
+    "siteCount": 203106,
     "recentlyMoved": [
+        {
+            "domain_name": "tricktrucks.com",
+            "destination": "Kinsta",
+            "date": "2026-12-01 21:32:30"
+        },
         {
             "domain_name": "beyond-networks.com",
             "destination": "Namecheap",
             "date": "2026-12-01 20:33:13"
+        },
+        {
+            "domain_name": "www.schaferelectric.com",
+            "destination": "Pressable",
+            "date": "2026-12-01 20:26:22"
+        },
+        {
+            "domain_name": "sparksofchangefoundation.org",
+            "destination": "Kinsta",
+            "date": "2026-12-01 20:24:06"
+        },
+        {
+            "domain_name": "kenholladaytravel.com",
+            "destination": "OVH",
+            "date": "2026-12-01 20:16:31"
+        },
+        {
+            "domain_name": "caplanglass.com",
+            "destination": "Kinsta",
+            "date": "2026-12-01 20:03:06"
         },
         {
             "domain_name": "www.creativeenergy.com",
@@ -475,31 +500,6 @@
             "domain_name": "treatments.samadiandds.com",
             "destination": "Bluehost",
             "date": "2026-11-29 09:23:51"
-        },
-        {
-            "domain_name": "www.deborahgeiger.com",
-            "destination": "Hostinger",
-            "date": "2026-11-29 08:13:59"
-        },
-        {
-            "domain_name": "partyperfectorlandoblog.com",
-            "destination": "BigScoots",
-            "date": "2026-11-29 03:45:43"
-        },
-        {
-            "domain_name": "www.amphetamineaddiction.rehab",
-            "destination": "Namecheap",
-            "date": "2026-11-29 03:40:36"
-        },
-        {
-            "domain_name": "www.psai.ie",
-            "destination": "IONOS",
-            "date": "2026-11-29 03:40:33"
-        },
-        {
-            "domain_name": "www.cadrugdetoxcenter.com",
-            "destination": "Namecheap",
-            "date": "2026-11-29 03:18:49"
         }
     ],
     "dailyMovedStat": {
@@ -1306,14 +1306,14 @@
         "2026-11-30": "202819"
     },
     "topDestinationHosts": {
-        "Pressable": 16267,
-        "Kinsta": 13726,
+        "Pressable": 16268,
+        "Kinsta": 13729,
         "SiteGround": 8544,
         "Digital Ocean": 8274,
         "Hostinger": 6812,
         "Bluehost": 4971,
         "GoDaddy": 2032,
-        "OVH": 1873,
+        "OVH": 1874,
         "BigScoots": 1448,
         "Namecheap": 1138,
         "Liquid Web": 1010,
