@@ -1,10 +1,20 @@
 {
-    "siteCount": 203167,
+    "siteCount": 203182,
     "recentlyMoved": [
+        {
+            "domain_name": "carterfamilyfold.org",
+            "destination": "Kinsta",
+            "date": "2026-12-02 04:52:27"
+        },
         {
             "domain_name": "hellohappinessdesign.com",
             "destination": "Pressable",
             "date": "2026-12-02 04:23:56"
+        },
+        {
+            "domain_name": "corals-reef.com",
+            "destination": "Namecheap",
+            "date": "2026-12-02 04:22:38"
         },
         {
             "domain_name": "www.milwaukee53206.com",
@@ -490,16 +500,6 @@
             "domain_name": "essentialoatmasterycourse.com",
             "destination": "Namecheap",
             "date": "2026-11-30 05:42:58"
-        },
-        {
-            "domain_name": "rfvii.com",
-            "destination": "Kinsta",
-            "date": "2026-11-30 04:28:02"
-        },
-        {
-            "domain_name": "pawsdigitalmarketing.com",
-            "destination": "Namecheap",
-            "date": "2026-11-30 03:51:55"
         }
     ],
     "dailyMovedStat": {
@@ -1308,7 +1308,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16270,
-        "Kinsta": 13736,
+        "Kinsta": 13737,
         "SiteGround": 8544,
         "Digital Ocean": 8274,
         "Hostinger": 6813,
@@ -1316,17 +1316,17 @@
         "GoDaddy": 2033,
         "OVH": 1874,
         "BigScoots": 1448,
-        "Namecheap": 1140,
+        "Namecheap": 1141,
         "Liquid Web": 1010,
         "WordPress.com": 900,
-        "GridPane": 835,
         "InMotion Hosting": 667,
         "IONOS": 628,
         "DreamHost": 604,
         "Hetzner Online": 588,
         "Elementor Hosting": 584,
         "A2 Hosting": 494,
-        "HostGator": 403
+        "HostGator": 403,
+        "Krystal Hosting": 312
     },
     "dailyTotalStat": {
         "2024-09-21": "745273",
