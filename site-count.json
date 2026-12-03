@@ -1,10 +1,40 @@
 {
-    "siteCount": 203568,
+    "siteCount": 203585,
     "recentlyMoved": [
+        {
+            "domain_name": "timessquarebillboard.com",
+            "destination": "Kinsta",
+            "date": "2026-12-03 09:20:42"
+        },
+        {
+            "domain_name": "cintrifusecapital.com",
+            "destination": "GoDaddy",
+            "date": "2026-12-03 09:05:24"
+        },
+        {
+            "domain_name": "www.splashsplashpoolservice.com",
+            "destination": "Namecheap",
+            "date": "2026-12-03 08:47:33"
+        },
+        {
+            "domain_name": "zebra-recruitment.com",
+            "destination": "Krystal Hosting",
+            "date": "2026-12-03 08:35:46"
+        },
         {
             "domain_name": "redballtours.com",
             "destination": "Hostinger",
             "date": "2026-12-03 08:30:10"
+        },
+        {
+            "domain_name": "www.odetobirth.com",
+            "destination": "Namecheap",
+            "date": "2026-12-03 08:19:44"
+        },
+        {
+            "domain_name": "kaitiaki.org.nz",
+            "destination": "Hostinger",
+            "date": "2026-12-03 08:00:45"
         },
         {
             "domain_name": "www.cilex.org.uk",
@@ -462,11 +492,6 @@
             "date": "2026-12-02 12:27:14"
         },
         {
-            "domain_name": "www.indparts.com",
-            "destination": "Pressable",
-            "date": "2026-12-02 12:17:28"
-        },
-        {
             "domain_name": "www.telemaque.org",
             "destination": "OVH",
             "date": "2026-12-02 12:16:01"
@@ -475,31 +500,6 @@
             "domain_name": "www.pfclaw.com",
             "destination": "Pressable",
             "date": "2026-12-02 12:15:11"
-        },
-        {
-            "domain_name": "www.filtrine.com",
-            "destination": "Pressable",
-            "date": "2026-12-02 12:09:36"
-        },
-        {
-            "domain_name": "www.greatlandadventures.com",
-            "destination": "Pressable",
-            "date": "2026-12-02 12:01:15"
-        },
-        {
-            "domain_name": "www.ap.org",
-            "destination": "WordPress VIP",
-            "date": "2026-12-02 12:00:00"
-        },
-        {
-            "domain_name": "www.gamingchairguide.com",
-            "destination": "Namecheap",
-            "date": "2026-12-02 11:29:22"
-        },
-        {
-            "domain_name": "harveyconstructioninc.com",
-            "destination": "Kinsta",
-            "date": "2026-12-02 11:27:40"
         }
     ],
     "dailyMovedStat": {
@@ -1309,15 +1309,15 @@
     },
     "topDestinationHosts": {
         "Pressable": 16289,
-        "Kinsta": 13755,
+        "Kinsta": 13756,
         "SiteGround": 8544,
         "Digital Ocean": 8280,
-        "Hostinger": 6822,
+        "Hostinger": 6823,
         "Bluehost": 4973,
-        "GoDaddy": 2034,
+        "GoDaddy": 2035,
         "OVH": 1878,
         "BigScoots": 1449,
-        "Namecheap": 1167,
+        "Namecheap": 1169,
         "Liquid Web": 1013,
         "WordPress.com": 900,
         "GridPane": 835,
