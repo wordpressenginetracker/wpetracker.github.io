@@ -1,5 +1,5 @@
 {
-    "siteCount": 203888,
+    "siteCount": 203891,
     "recentlyMoved": [
         {
             "domain_name": "yardsweepers.net",
@@ -10,6 +10,11 @@
             "domain_name": "tessrene.com",
             "destination": "Bluehost",
             "date": "2026-12-04 01:11:16"
+        },
+        {
+            "domain_name": "usvsherd.com",
+            "destination": "Pressable",
+            "date": "2026-12-04 01:05:44"
         },
         {
             "domain_name": "creativecomfortinc.com",
@@ -495,11 +500,6 @@
             "domain_name": "www.thomasgseafoundation.org",
             "destination": "Namecheap",
             "date": "2026-12-03 00:53:53"
-        },
-        {
-            "domain_name": "spreadsheetlove.com",
-            "destination": "Namecheap",
-            "date": "2026-12-03 00:39:10"
         }
     ],
     "dailyMovedStat": {
@@ -1309,7 +1309,7 @@
         "2026-12-03": "203857"
     },
     "topDestinationHosts": {
-        "Pressable": 16319,
+        "Pressable": 16320,
         "Kinsta": 13779,
         "SiteGround": 8544,
         "Digital Ocean": 8283,
