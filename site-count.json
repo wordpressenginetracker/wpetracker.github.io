@@ -1,6 +1,26 @@
 {
-    "siteCount": 203916,
+    "siteCount": 203938,
     "recentlyMoved": [
+        {
+            "domain_name": "askdrweiss.com",
+            "destination": "Bluehost",
+            "date": "2026-12-04 08:20:50"
+        },
+        {
+            "domain_name": "www.constructionwyre.com",
+            "destination": "Namecheap",
+            "date": "2026-12-04 07:50:25"
+        },
+        {
+            "domain_name": "www.districtlab.eu",
+            "destination": "OVH",
+            "date": "2026-12-04 07:35:57"
+        },
+        {
+            "domain_name": "gdavalosdesign.com",
+            "destination": "HostGator",
+            "date": "2026-12-04 07:29:26"
+        },
         {
             "domain_name": "www.sreevisalam.com",
             "destination": "Hostinger",
@@ -480,26 +500,6 @@
             "domain_name": "4bmarketing.com",
             "destination": "Kinsta",
             "date": "2026-12-03 11:09:50"
-        },
-        {
-            "domain_name": "timessquarebillboard.com",
-            "destination": "Kinsta",
-            "date": "2026-12-03 09:20:42"
-        },
-        {
-            "domain_name": "cintrifusecapital.com",
-            "destination": "GoDaddy",
-            "date": "2026-12-03 09:05:24"
-        },
-        {
-            "domain_name": "www.splashsplashpoolservice.com",
-            "destination": "Namecheap",
-            "date": "2026-12-03 08:47:33"
-        },
-        {
-            "domain_name": "zebra-recruitment.com",
-            "destination": "Krystal Hosting",
-            "date": "2026-12-03 08:35:46"
         }
     ],
     "dailyMovedStat": {
@@ -1314,11 +1314,11 @@
         "SiteGround": 8544,
         "Digital Ocean": 8283,
         "Hostinger": 6827,
-        "Bluehost": 4982,
+        "Bluehost": 4983,
         "GoDaddy": 2039,
-        "OVH": 1880,
+        "OVH": 1881,
         "BigScoots": 1453,
-        "Namecheap": 1180,
+        "Namecheap": 1181,
         "Liquid Web": 1018,
         "WordPress.com": 900,
         "GridPane": 835,
@@ -1328,7 +1328,7 @@
         "Hetzner Online": 590,
         "Elementor Hosting": 584,
         "A2 Hosting": 496,
-        "HostGator": 404
+        "HostGator": 405
     },
     "dailyTotalStat": {
         "2024-09-21": "745273",
