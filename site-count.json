@@ -1,15 +1,30 @@
 {
-    "siteCount": 204087,
+    "siteCount": 204093,
     "recentlyMoved": [
+        {
+            "domain_name": "walkforhope.com",
+            "destination": "Hostinger",
+            "date": "2026-12-04 17:48:14"
+        },
         {
             "domain_name": "uclibraryfoundation.org",
             "destination": "Hostinger",
             "date": "2026-12-04 17:47:11"
         },
         {
+            "domain_name": "onehoperefuge.org",
+            "destination": "Hostinger",
+            "date": "2026-12-04 17:43:56"
+        },
+        {
             "domain_name": "mjknapp.com",
             "destination": "InMotion Hosting",
             "date": "2026-12-04 17:39:01"
+        },
+        {
+            "domain_name": "feedingthecarolinas.org",
+            "destination": "Hostinger",
+            "date": "2026-12-04 17:13:00"
         },
         {
             "domain_name": "mcnameeshowpigs.com",
@@ -485,21 +500,6 @@
             "domain_name": "www.wbrassessor.org",
             "destination": "Pressable",
             "date": "2026-12-03 16:46:23"
-        },
-        {
-            "domain_name": "carbidesecure.com",
-            "destination": "OVH",
-            "date": "2026-12-03 16:34:21"
-        },
-        {
-            "domain_name": "signup.nextslot.io",
-            "destination": "Pressable",
-            "date": "2026-12-03 16:33:58"
-        },
-        {
-            "domain_name": "catherinehinds.edu",
-            "destination": "Kinsta",
-            "date": "2026-12-03 16:06:47"
         }
     ],
     "dailyMovedStat": {
@@ -1313,7 +1313,7 @@
         "Kinsta": 13783,
         "SiteGround": 8544,
         "Digital Ocean": 8285,
-        "Hostinger": 6830,
+        "Hostinger": 6834,
         "Bluehost": 4984,
         "GoDaddy": 2039,
         "OVH": 1881,
