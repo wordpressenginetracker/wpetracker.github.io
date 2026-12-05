@@ -1,6 +1,11 @@
 {
-    "siteCount": 204264,
+    "siteCount": 204275,
     "recentlyMoved": [
+        {
+            "domain_name": "lockeandcodistilling.com",
+            "destination": "Kinsta",
+            "date": "2026-12-05 09:03:37"
+        },
         {
             "domain_name": "recursosespanol.com",
             "destination": "Kinsta",
@@ -490,11 +495,6 @@
             "domain_name": "gdavalosdesign.com",
             "destination": "HostGator",
             "date": "2026-12-04 07:29:26"
-        },
-        {
-            "domain_name": "www.sreevisalam.com",
-            "destination": "Hostinger",
-            "date": "2026-12-04 05:10:44"
         },
         {
             "domain_name": "dambrosiovo.com",
@@ -1311,7 +1311,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16348,
-        "Kinsta": 13796,
+        "Kinsta": 13797,
         "SiteGround": 8544,
         "Digital Ocean": 8291,
         "Hostinger": 6837,
