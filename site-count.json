@@ -1,15 +1,35 @@
 {
-    "siteCount": 204456,
+    "siteCount": 204478,
     "recentlyMoved": [
+        {
+            "domain_name": "lubbockwomensclub.com",
+            "destination": "Kinsta",
+            "date": "2026-12-05 21:04:29"
+        },
+        {
+            "domain_name": "www.thelackeylawfirm.com",
+            "destination": "Hostinger",
+            "date": "2026-12-05 21:01:33"
+        },
         {
             "domain_name": "www.masonrybyconrad.com",
             "destination": "Pressable",
             "date": "2026-12-05 20:42:48"
         },
         {
+            "domain_name": "kowitzfinancialgroup.com",
+            "destination": "Kinsta",
+            "date": "2026-12-05 20:35:49"
+        },
+        {
             "domain_name": "www.livclerk.org",
             "destination": "Pressable",
             "date": "2026-12-05 20:25:52"
+        },
+        {
+            "domain_name": "tauruscpas.com",
+            "destination": "Kinsta",
+            "date": "2026-12-05 20:24:07"
         },
         {
             "domain_name": "performancesoftwash.com",
@@ -457,11 +477,6 @@
             "date": "2026-12-04 16:42:29"
         },
         {
-            "domain_name": "bludaufab.com",
-            "destination": "Pressable",
-            "date": "2026-12-04 16:38:59"
-        },
-        {
             "domain_name": "dimelingandschrot.com",
             "destination": "Pressable",
             "date": "2026-12-04 16:38:35"
@@ -477,11 +492,6 @@
             "date": "2026-12-04 16:35:40"
         },
         {
-            "domain_name": "www.itdinteractive.com",
-            "destination": "Kinsta",
-            "date": "2026-12-04 16:34:48"
-        },
-        {
             "domain_name": "kochpaints.com",
             "destination": "InMotion Hosting",
             "date": "2026-12-04 16:21:39"
@@ -490,16 +500,6 @@
             "domain_name": "centralohioemmaus.org",
             "destination": "InMotion Hosting",
             "date": "2026-12-04 16:20:10"
-        },
-        {
-            "domain_name": "serrapilheira.org",
-            "destination": "Hostinger",
-            "date": "2026-12-04 16:09:18"
-        },
-        {
-            "domain_name": "jenolistic.com",
-            "destination": "Hostinger",
-            "date": "2026-12-04 16:00:57"
         }
     ],
     "dailyMovedStat": {
@@ -1310,11 +1310,11 @@
         "2026-12-04": "204198"
     },
     "topDestinationHosts": {
-        "Pressable": 16358,
-        "Kinsta": 13805,
+        "Pressable": 16360,
+        "Kinsta": 13808,
         "SiteGround": 8544,
         "Digital Ocean": 8293,
-        "Hostinger": 6839,
+        "Hostinger": 6840,
         "Bluehost": 4985,
         "GoDaddy": 2039,
         "OVH": 1884,
