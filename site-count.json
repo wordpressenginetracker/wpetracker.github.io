@@ -1,5 +1,5 @@
 {
-    "siteCount": 204334,
+    "siteCount": 204339,
     "recentlyMoved": [
         {
             "domain_name": "envision.community",
@@ -10,6 +10,11 @@
             "domain_name": "coverrainsurance.com",
             "destination": "Pressable",
             "date": "2026-12-05 13:17:35"
+        },
+        {
+            "domain_name": "nwhp.net",
+            "destination": "Pressable",
+            "date": "2026-12-05 13:17:24"
         },
         {
             "domain_name": "lesterins.net",
@@ -490,11 +495,6 @@
             "domain_name": "www.kozyheat.com",
             "destination": "Digital Ocean",
             "date": "2026-12-04 12:08:49"
-        },
-        {
-            "domain_name": "hybridmarketingco.com",
-            "destination": "Kinsta",
-            "date": "2026-12-04 12:05:48"
         },
         {
             "domain_name": "buenavistapropertymanagement.com",
@@ -1310,8 +1310,8 @@
         "2026-12-04": "204198"
     },
     "topDestinationHosts": {
-        "Pressable": 16351,
-        "Kinsta": 13800,
+        "Pressable": 16352,
+        "Kinsta": 13801,
         "SiteGround": 8544,
         "Digital Ocean": 8292,
         "Hostinger": 6837,
