@@ -1,6 +1,11 @@
 {
-    "siteCount": 204248,
+    "siteCount": 204250,
     "recentlyMoved": [
+        {
+            "domain_name": "omakirjasto.fi",
+            "destination": "Hetzner Online",
+            "date": "2026-12-05 05:45:17"
+        },
         {
             "domain_name": "www.wyomingdetoxcenter.com",
             "destination": "Namecheap",
@@ -490,11 +495,6 @@
             "domain_name": "chheatingandcooling.com",
             "destination": "Bluehost",
             "date": "2026-12-04 04:43:25"
-        },
-        {
-            "domain_name": "burkeyhvac.com",
-            "destination": "Bluehost",
-            "date": "2026-12-04 04:25:36"
         },
         {
             "domain_name": "www.nelgo.com",
@@ -1326,7 +1326,7 @@
         "InMotion Hosting": 702,
         "IONOS": 633,
         "DreamHost": 606,
-        "Hetzner Online": 591,
+        "Hetzner Online": 592,
         "Elementor Hosting": 584,
         "A2 Hosting": 496,
         "HostGator": 405
