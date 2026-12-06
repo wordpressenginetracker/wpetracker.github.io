@@ -1,6 +1,11 @@
 {
-    "siteCount": 204614,
+    "siteCount": 204637,
     "recentlyMoved": [
+        {
+            "domain_name": "www.cincinnaticocainerehab.com",
+            "destination": "Namecheap",
+            "date": "2026-12-06 20:17:22"
+        },
         {
             "domain_name": "www.oregonopiaterehab.com",
             "destination": "Namecheap",
@@ -485,11 +490,6 @@
             "domain_name": "simplygorgeousmv.com",
             "destination": "InMotion Hosting",
             "date": "2026-12-04 20:03:03"
-        },
-        {
-            "domain_name": "www.bottomholeassurance.com",
-            "destination": "Pressable",
-            "date": "2026-12-04 19:57:51"
         },
         {
             "domain_name": "preferredlogistics.com",
@@ -1312,7 +1312,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16361,
-        "Kinsta": 13816,
+        "Kinsta": 13817,
         "SiteGround": 8544,
         "Digital Ocean": 8293,
         "Hostinger": 6844,
@@ -1320,7 +1320,7 @@
         "GoDaddy": 2039,
         "OVH": 1885,
         "BigScoots": 1456,
-        "Namecheap": 1198,
+        "Namecheap": 1199,
         "Liquid Web": 1018,
         "WordPress.com": 903,
         "GridPane": 836,
