@@ -1,6 +1,11 @@
 {
-    "siteCount": 204543,
+    "siteCount": 204558,
     "recentlyMoved": [
+        {
+            "domain_name": "bedfordcofc.org",
+            "destination": "Namecheap",
+            "date": "2026-12-06 12:09:41"
+        },
         {
             "domain_name": "collinsperformance.com",
             "destination": "Kinsta",
@@ -490,11 +495,6 @@
             "domain_name": "onehoperefuge.org",
             "destination": "Hostinger",
             "date": "2026-12-04 17:43:56"
-        },
-        {
-            "domain_name": "mjknapp.com",
-            "destination": "InMotion Hosting",
-            "date": "2026-12-04 17:39:01"
         },
         {
             "domain_name": "feedingthecarolinas.org",
@@ -1320,7 +1320,7 @@
         "GoDaddy": 2039,
         "OVH": 1884,
         "BigScoots": 1456,
-        "Namecheap": 1196,
+        "Namecheap": 1197,
         "Liquid Web": 1018,
         "WordPress.com": 903,
         "GridPane": 836,
