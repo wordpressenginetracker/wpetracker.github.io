@@ -1,6 +1,11 @@
 {
-    "siteCount": 204588,
+    "siteCount": 204600,
     "recentlyMoved": [
+        {
+            "domain_name": "wishlisttravels.com",
+            "destination": "OVH",
+            "date": "2026-12-06 15:33:42"
+        },
         {
             "domain_name": "ukdeafsport.org.uk",
             "destination": "Kinsta",
@@ -495,11 +500,6 @@
             "domain_name": "www.arizonaheroinrehab.com",
             "destination": "Namecheap",
             "date": "2026-12-04 19:37:01"
-        },
-        {
-            "domain_name": "www.aes-energyservices.com",
-            "destination": "Pressable",
-            "date": "2026-12-04 19:25:34"
         }
     ],
     "dailyMovedStat": {
@@ -1318,7 +1318,7 @@
         "Hostinger": 6843,
         "Bluehost": 4986,
         "GoDaddy": 2039,
-        "OVH": 1884,
+        "OVH": 1885,
         "BigScoots": 1456,
         "Namecheap": 1197,
         "Liquid Web": 1018,
