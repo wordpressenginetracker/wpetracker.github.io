@@ -1,10 +1,15 @@
 {
-    "siteCount": 204697,
+    "siteCount": 204710,
     "recentlyMoved": [
         {
             "domain_name": "lumanity.com",
             "destination": "Digital Ocean",
             "date": "2026-12-07 01:46:23"
+        },
+        {
+            "domain_name": "disciplesvillage.org",
+            "destination": "Kinsta",
+            "date": "2026-12-07 01:44:45"
         },
         {
             "domain_name": "cfhc.org",
@@ -490,11 +495,6 @@
             "domain_name": "www.royaloak.com",
             "destination": "Kinsta",
             "date": "2026-12-04 20:16:32"
-        },
-        {
-            "domain_name": "sharpenedpenciltutoring.com",
-            "destination": "InMotion Hosting",
-            "date": "2026-12-04 20:11:01"
         },
         {
             "domain_name": "simplygorgeousmv.com",
@@ -1313,9 +1313,9 @@
     },
     "topDestinationHosts": {
         "Pressable": 16362,
-        "Kinsta": 13819,
+        "Kinsta": 13820,
         "SiteGround": 8544,
-        "Digital Ocean": 8293,
+        "Digital Ocean": 8294,
         "Hostinger": 6847,
         "Bluehost": 4986,
         "GoDaddy": 2039,
