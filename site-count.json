@@ -1,6 +1,16 @@
 {
-    "siteCount": 204849,
+    "siteCount": 204862,
     "recentlyMoved": [
+        {
+            "domain_name": "karriereverktoy.no",
+            "destination": "Kinsta",
+            "date": "2026-12-07 20:53:17"
+        },
+        {
+            "domain_name": "letsbuyabiz.xyz",
+            "destination": "Namecheap",
+            "date": "2026-12-07 20:22:34"
+        },
         {
             "domain_name": "hughandjanefergusonfoundation.org",
             "destination": "Digital Ocean",
@@ -490,16 +500,6 @@
             "domain_name": "www.wyomingdetoxcenter.com",
             "destination": "Namecheap",
             "date": "2026-12-05 04:33:11"
-        },
-        {
-            "domain_name": "illuminatelightingcompany.com",
-            "destination": "Kinsta",
-            "date": "2026-12-05 04:27:43"
-        },
-        {
-            "domain_name": "www.jean-delahousse.net",
-            "destination": "OVH",
-            "date": "2026-12-05 03:58:33"
         }
     ],
     "dailyMovedStat": {
@@ -1313,7 +1313,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16363,
-        "Kinsta": 13824,
+        "Kinsta": 13825,
         "SiteGround": 8544,
         "Digital Ocean": 8298,
         "Hostinger": 6848,
@@ -1321,7 +1321,7 @@
         "GoDaddy": 2039,
         "OVH": 1885,
         "BigScoots": 1456,
-        "Namecheap": 1219,
+        "Namecheap": 1220,
         "Liquid Web": 1019,
         "WordPress.com": 904,
         "GridPane": 836,
