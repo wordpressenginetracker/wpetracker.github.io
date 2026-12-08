@@ -1,6 +1,26 @@
 {
-    "siteCount": 204906,
+    "siteCount": 204923,
     "recentlyMoved": [
+        {
+            "domain_name": "www.locksmithmarketing.io",
+            "destination": "Namecheap",
+            "date": "2026-12-08 08:08:05"
+        },
+        {
+            "domain_name": "pedro.agency",
+            "destination": "Kinsta",
+            "date": "2026-12-08 07:37:38"
+        },
+        {
+            "domain_name": "www.monarchdentalclinic.co.in",
+            "destination": "Hostinger",
+            "date": "2026-12-08 07:36:46"
+        },
+        {
+            "domain_name": "www.craco.de",
+            "destination": "Hetzner Online",
+            "date": "2026-12-08 07:30:21"
+        },
         {
             "domain_name": "kkisproject.org",
             "destination": "Hostinger",
@@ -480,26 +500,6 @@
             "domain_name": "theparlour.net",
             "destination": "Kinsta",
             "date": "2026-12-05 12:44:38"
-        },
-        {
-            "domain_name": "retromash.com",
-            "destination": "Digital Ocean",
-            "date": "2026-12-05 12:12:47"
-        },
-        {
-            "domain_name": "powermentstudio.nl",
-            "destination": "BigScoots",
-            "date": "2026-12-05 12:11:43"
-        },
-        {
-            "domain_name": "aaurology.com",
-            "destination": "GridPane",
-            "date": "2026-12-05 11:58:34"
-        },
-        {
-            "domain_name": "rachelandradephotography.com",
-            "destination": "BigScoots",
-            "date": "2026-12-05 11:38:12"
         }
     ],
     "dailyMovedStat": {
@@ -1314,10 +1314,10 @@
     },
     "topDestinationHosts": {
         "Pressable": 16364,
-        "Kinsta": 13826,
+        "Kinsta": 13827,
         "SiteGround": 8544,
         "Digital Ocean": 8299,
-        "Hostinger": 6849,
+        "Hostinger": 6850,
         "Bluehost": 4986,
         "GoDaddy": 2039,
         "OVH": 1885,
@@ -1329,7 +1329,7 @@
         "InMotion Hosting": 703,
         "IONOS": 633,
         "DreamHost": 607,
-        "Hetzner Online": 594,
+        "Hetzner Online": 595,
         "Elementor Hosting": 584,
         "A2 Hosting": 496,
         "HostGator": 405
