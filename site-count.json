@@ -1,15 +1,50 @@
 {
-    "siteCount": 204967,
+    "siteCount": 204996,
     "recentlyMoved": [
+        {
+            "domain_name": "learnaccent.com",
+            "destination": "Digital Ocean",
+            "date": "2026-12-08 13:10:16"
+        },
+        {
+            "domain_name": "libationplaza.com",
+            "destination": "Kinsta",
+            "date": "2026-12-08 12:55:02"
+        },
+        {
+            "domain_name": "torreon.com",
+            "destination": "Pressable",
+            "date": "2026-12-08 12:41:43"
+        },
+        {
+            "domain_name": "companiesdoinggood.org",
+            "destination": "Kinsta",
+            "date": "2026-12-08 12:41:09"
+        },
         {
             "domain_name": "www.goodbye2debt.com",
             "destination": "Namecheap",
             "date": "2026-12-08 12:31:13"
         },
         {
+            "domain_name": "davidhillis.ca",
+            "destination": "Kinsta",
+            "date": "2026-12-08 12:30:57"
+        },
+        {
+            "domain_name": "lindiconstruction.com",
+            "destination": "Hetzner Online",
+            "date": "2026-12-08 12:29:12"
+        },
+        {
             "domain_name": "www.grkb.com",
             "destination": "Kinsta",
             "date": "2026-12-08 12:23:09"
+        },
+        {
+            "domain_name": "www.shepherdbrombley.co.uk",
+            "destination": "Hostinger",
+            "date": "2026-12-08 12:19:33"
         },
         {
             "domain_name": "gutterworkswv.net",
@@ -465,41 +500,6 @@
             "domain_name": "tauruscpas.com",
             "destination": "Kinsta",
             "date": "2026-12-05 20:24:07"
-        },
-        {
-            "domain_name": "performancesoftwash.com",
-            "destination": "Hostinger",
-            "date": "2026-12-05 20:09:52"
-        },
-        {
-            "domain_name": "harringtoncommercial.com",
-            "destination": "Kinsta",
-            "date": "2026-12-05 19:53:24"
-        },
-        {
-            "domain_name": "www.erlingsonbanks.com",
-            "destination": "Pressable",
-            "date": "2026-12-05 19:46:25"
-        },
-        {
-            "domain_name": "philanthropy.jmrodgers.com",
-            "destination": "Kinsta",
-            "date": "2026-12-05 19:21:27"
-        },
-        {
-            "domain_name": "unitedcoachandtour.com",
-            "destination": "Hostinger",
-            "date": "2026-12-05 17:27:42"
-        },
-        {
-            "domain_name": "marylandrestaurantweek.com",
-            "destination": "Kinsta",
-            "date": "2026-12-05 17:02:16"
-        },
-        {
-            "domain_name": "trumbullcc.org",
-            "destination": "DreamHost",
-            "date": "2026-12-05 16:49:09"
         }
     ],
     "dailyMovedStat": {
@@ -1313,11 +1313,11 @@
         "2026-12-07": "204863"
     },
     "topDestinationHosts": {
-        "Pressable": 16366,
-        "Kinsta": 13829,
+        "Pressable": 16367,
+        "Kinsta": 13832,
         "SiteGround": 8544,
-        "Digital Ocean": 8300,
-        "Hostinger": 6850,
+        "Digital Ocean": 8301,
+        "Hostinger": 6851,
         "Bluehost": 4986,
         "GoDaddy": 2039,
         "OVH": 1885,
@@ -1329,7 +1329,7 @@
         "InMotion Hosting": 703,
         "IONOS": 633,
         "DreamHost": 607,
-        "Hetzner Online": 595,
+        "Hetzner Online": 596,
         "Elementor Hosting": 584,
         "A2 Hosting": 496,
         "HostGator": 405
