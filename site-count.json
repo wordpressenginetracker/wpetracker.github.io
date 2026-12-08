@@ -1,6 +1,11 @@
 {
-    "siteCount": 205065,
+    "siteCount": 205068,
     "recentlyMoved": [
+        {
+            "domain_name": "watsondefense.com",
+            "destination": "Digital Ocean",
+            "date": "2026-12-08 17:23:08"
+        },
         {
             "domain_name": "www.santarosaelectric.com",
             "destination": "Pressable",
@@ -490,11 +495,6 @@
             "domain_name": "ukdeafsport.org.uk",
             "destination": "Kinsta",
             "date": "2026-12-06 13:19:13"
-        },
-        {
-            "domain_name": "tacomaengineers.com",
-            "destination": "Kinsta",
-            "date": "2026-12-06 12:56:12"
         },
         {
             "domain_name": "ctlonline.org",
@@ -1316,7 +1316,7 @@
         "Pressable": 16372,
         "Kinsta": 13837,
         "SiteGround": 8544,
-        "Digital Ocean": 8304,
+        "Digital Ocean": 8305,
         "Hostinger": 6856,
         "Bluehost": 4986,
         "GoDaddy": 2039,
