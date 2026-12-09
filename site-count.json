@@ -1,10 +1,20 @@
 {
-    "siteCount": 205217,
+    "siteCount": 205221,
     "recentlyMoved": [
         {
             "domain_name": "valleyathletics.co",
             "destination": "Hostinger",
             "date": "2026-12-09 05:39:39"
+        },
+        {
+            "domain_name": "expertized.com",
+            "destination": "Digital Ocean",
+            "date": "2026-12-09 05:28:40"
+        },
+        {
+            "domain_name": "estatesandleisure.co.uk",
+            "destination": "Kinsta",
+            "date": "2026-12-09 05:05:34"
         },
         {
             "domain_name": "tactilematerials.com",
@@ -490,16 +500,6 @@
             "domain_name": "uncleherbs.com",
             "destination": "Kinsta",
             "date": "2026-12-07 09:41:07"
-        },
-        {
-            "domain_name": "lightshade.com",
-            "destination": "Kinsta",
-            "date": "2026-12-07 08:22:14"
-        },
-        {
-            "domain_name": "www.detoxcentersheroin.com",
-            "destination": "Namecheap",
-            "date": "2026-12-07 07:31:51"
         }
     ],
     "dailyMovedStat": {
@@ -1315,10 +1315,10 @@
     },
     "topDestinationHosts": {
         "Pressable": 16377,
-        "Kinsta": 13846,
+        "Kinsta": 13847,
         "SiteGround": 8544,
-        "Digital Ocean": 8307,
-        "Hostinger": 6859,
+        "Digital Ocean": 8308,
+        "Hostinger": 6860,
         "Bluehost": 4987,
         "GoDaddy": 2040,
         "OVH": 1891,
