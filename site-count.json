@@ -1,6 +1,11 @@
 {
-    "siteCount": 205151,
+    "siteCount": 205170,
     "recentlyMoved": [
+        {
+            "domain_name": "aamgi.com",
+            "destination": "Pressable",
+            "date": "2026-12-08 23:11:38"
+        },
         {
             "domain_name": "wearehopetravels.com",
             "destination": "OVH",
@@ -495,11 +500,6 @@
             "domain_name": "disciplesvillage.org",
             "destination": "Kinsta",
             "date": "2026-12-07 01:44:45"
-        },
-        {
-            "domain_name": "www.thrasio.com",
-            "destination": "InMotion Hosting",
-            "date": "2026-12-07 01:02:54"
         }
     ],
     "dailyMovedStat": {
@@ -1314,7 +1314,7 @@
         "2026-12-08": "205151"
     },
     "topDestinationHosts": {
-        "Pressable": 16376,
+        "Pressable": 16377,
         "Kinsta": 13845,
         "SiteGround": 8544,
         "Digital Ocean": 8305,
