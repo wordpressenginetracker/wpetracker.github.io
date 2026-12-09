@@ -1,6 +1,26 @@
 {
-    "siteCount": 205191,
+    "siteCount": 205202,
     "recentlyMoved": [
+        {
+            "domain_name": "purelifegetaways.com",
+            "destination": "OVH",
+            "date": "2026-12-09 04:07:31"
+        },
+        {
+            "domain_name": "heartcrymissionary.com",
+            "destination": "Kinsta",
+            "date": "2026-12-09 03:34:13"
+        },
+        {
+            "domain_name": "www.wickedstuffed.com",
+            "destination": "Hostinger",
+            "date": "2026-12-09 03:22:05"
+        },
+        {
+            "domain_name": "www.thurmanortho.com",
+            "destination": "Hostinger",
+            "date": "2026-12-09 03:19:10"
+        },
         {
             "domain_name": "colemedical.health",
             "destination": "Digital Ocean",
@@ -480,26 +500,6 @@
             "domain_name": "youressencecoach.com",
             "destination": "Namecheap",
             "date": "2026-12-07 04:54:25"
-        },
-        {
-            "domain_name": "carminespig.com",
-            "destination": "Namecheap",
-            "date": "2026-12-07 04:40:25"
-        },
-        {
-            "domain_name": "www.santaanaopiaterehab.com",
-            "destination": "Namecheap",
-            "date": "2026-12-07 04:30:26"
-        },
-        {
-            "domain_name": "www.sanantonioheroinrehab.com",
-            "destination": "Namecheap",
-            "date": "2026-12-07 04:30:26"
-        },
-        {
-            "domain_name": "www.sadoveplasticsurgery.com",
-            "destination": "Namecheap",
-            "date": "2026-12-07 04:30:26"
         }
     ],
     "dailyMovedStat": {
@@ -1315,13 +1315,13 @@
     },
     "topDestinationHosts": {
         "Pressable": 16377,
-        "Kinsta": 13845,
+        "Kinsta": 13846,
         "SiteGround": 8544,
         "Digital Ocean": 8307,
-        "Hostinger": 6857,
+        "Hostinger": 6859,
         "Bluehost": 4987,
         "GoDaddy": 2039,
-        "OVH": 1889,
+        "OVH": 1890,
         "BigScoots": 1458,
         "Namecheap": 1231,
         "Liquid Web": 1019,
