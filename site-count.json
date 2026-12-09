@@ -1,6 +1,46 @@
 {
-    "siteCount": 205517,
+    "siteCount": 205544,
     "recentlyMoved": [
+        {
+            "domain_name": "www.thinkambient.fr",
+            "destination": "Kinsta",
+            "date": "2026-12-09 21:08:36"
+        },
+        {
+            "domain_name": "www.thinkambient.de",
+            "destination": "Kinsta",
+            "date": "2026-12-09 21:08:36"
+        },
+        {
+            "domain_name": "www.thinkambient.co.uk",
+            "destination": "Kinsta",
+            "date": "2026-12-09 21:08:36"
+        },
+        {
+            "domain_name": "duped.online",
+            "destination": "Kinsta",
+            "date": "2026-12-09 21:06:01"
+        },
+        {
+            "domain_name": "medicareinsuranceinformation.com",
+            "destination": "Hostinger",
+            "date": "2026-12-09 20:59:30"
+        },
+        {
+            "domain_name": "slusseragency.com",
+            "destination": "Pressable",
+            "date": "2026-12-09 20:52:07"
+        },
+        {
+            "domain_name": "stylblue.com",
+            "destination": "Namecheap",
+            "date": "2026-12-09 20:39:36"
+        },
+        {
+            "domain_name": "www.modernmedicine.com.au",
+            "destination": "GoDaddy",
+            "date": "2026-12-09 20:29:14"
+        },
         {
             "domain_name": "www.firstcallpharmacy.net",
             "destination": "Pressable",
@@ -460,46 +500,6 @@
             "domain_name": "tactilematerials.com",
             "destination": "GoDaddy",
             "date": "2026-12-09 04:56:11"
-        },
-        {
-            "domain_name": "sunsandseastravel.com",
-            "destination": "OVH",
-            "date": "2026-12-09 04:40:43"
-        },
-        {
-            "domain_name": "purelifegetaways.com",
-            "destination": "OVH",
-            "date": "2026-12-09 04:07:31"
-        },
-        {
-            "domain_name": "heartcrymissionary.com",
-            "destination": "Kinsta",
-            "date": "2026-12-09 03:34:13"
-        },
-        {
-            "domain_name": "www.wickedstuffed.com",
-            "destination": "Hostinger",
-            "date": "2026-12-09 03:22:05"
-        },
-        {
-            "domain_name": "www.thurmanortho.com",
-            "destination": "Hostinger",
-            "date": "2026-12-09 03:19:10"
-        },
-        {
-            "domain_name": "colemedical.health",
-            "destination": "Digital Ocean",
-            "date": "2026-12-09 00:57:39"
-        },
-        {
-            "domain_name": "dfwwildlife.com",
-            "destination": "Digital Ocean",
-            "date": "2026-12-09 00:44:21"
-        },
-        {
-            "domain_name": "kneadandnourishspa.com",
-            "destination": "BigScoots",
-            "date": "2026-12-09 00:40:11"
         }
     ],
     "dailyMovedStat": {
@@ -1314,16 +1314,16 @@
         "2026-12-08": "205151"
     },
     "topDestinationHosts": {
-        "Pressable": 16400,
-        "Kinsta": 13876,
+        "Pressable": 16401,
+        "Kinsta": 13880,
         "SiteGround": 8544,
         "Digital Ocean": 8315,
-        "Hostinger": 6865,
+        "Hostinger": 6866,
         "Bluehost": 4990,
-        "GoDaddy": 2040,
+        "GoDaddy": 2041,
         "OVH": 1894,
         "BigScoots": 1467,
-        "Namecheap": 1238,
+        "Namecheap": 1239,
         "Liquid Web": 1019,
         "WordPress.com": 907,
         "GridPane": 836,
