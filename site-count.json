@@ -1,5 +1,5 @@
 {
-    "siteCount": 205728,
+    "siteCount": 205733,
     "recentlyMoved": [
         {
             "domain_name": "trustedtutors.com",
@@ -10,6 +10,11 @@
             "domain_name": "madeonsundays.com",
             "destination": "BigScoots",
             "date": "2026-12-10 13:17:42"
+        },
+        {
+            "domain_name": "ericakearnsphoto.com",
+            "destination": "BigScoots",
+            "date": "2026-12-10 13:13:59"
         },
         {
             "domain_name": "eichholtzcanarias.com",
@@ -485,11 +490,6 @@
             "domain_name": "www.oakeslawnevada.com",
             "destination": "Kinsta",
             "date": "2026-12-09 16:10:10"
-        },
-        {
-            "domain_name": "www.heartland.farm",
-            "destination": "Pressable",
-            "date": "2026-12-09 16:07:40"
         },
         {
             "domain_name": "biggestlittlelearningcenter.com",
@@ -1316,14 +1316,14 @@
     },
     "topDestinationHosts": {
         "Pressable": 16414,
-        "Kinsta": 13892,
+        "Kinsta": 13893,
         "SiteGround": 8544,
         "Digital Ocean": 8324,
         "Hostinger": 6869,
         "Bluehost": 4991,
         "GoDaddy": 2042,
         "OVH": 1895,
-        "BigScoots": 1473,
+        "BigScoots": 1474,
         "Namecheap": 1245,
         "Liquid Web": 1019,
         "WordPress.com": 909,
