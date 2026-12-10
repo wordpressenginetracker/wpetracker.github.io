@@ -1,6 +1,16 @@
 {
-    "siteCount": 205625,
+    "siteCount": 205636,
     "recentlyMoved": [
+        {
+            "domain_name": "www.hometownplumbingtn.com",
+            "destination": "Kinsta",
+            "date": "2026-12-10 08:18:08"
+        },
+        {
+            "domain_name": "hartfordpm.com",
+            "destination": "Hostinger",
+            "date": "2026-12-10 07:37:52"
+        },
         {
             "domain_name": "europeansink.com",
             "destination": "Digital Ocean",
@@ -482,19 +492,9 @@
             "date": "2026-12-09 12:50:04"
         },
         {
-            "domain_name": "www.shopsouthtownecrossing.com",
-            "destination": "Kinsta",
-            "date": "2026-12-09 12:45:18"
-        },
-        {
             "domain_name": "luraypeanut.com",
             "destination": "Pressable",
             "date": "2026-12-09 12:35:04"
-        },
-        {
-            "domain_name": "www.skincancer.org",
-            "destination": "Kinsta",
-            "date": "2026-12-09 12:34:55"
         },
         {
             "domain_name": "www.thelaundryroomtideswell.co.uk",
@@ -1316,10 +1316,10 @@
     },
     "topDestinationHosts": {
         "Pressable": 16404,
-        "Kinsta": 13883,
+        "Kinsta": 13884,
         "SiteGround": 8544,
         "Digital Ocean": 8322,
-        "Hostinger": 6867,
+        "Hostinger": 6868,
         "Bluehost": 4991,
         "GoDaddy": 2042,
         "OVH": 1894,
