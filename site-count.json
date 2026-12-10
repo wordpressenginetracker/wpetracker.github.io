@@ -1,6 +1,11 @@
 {
-    "siteCount": 205649,
+    "siteCount": 205653,
     "recentlyMoved": [
+        {
+            "domain_name": "wastewatertechnologytrainers.com",
+            "destination": "Pressable",
+            "date": "2026-12-10 09:35:16"
+        },
         {
             "domain_name": "maxicarrental.com.au",
             "destination": "Digital Ocean",
@@ -495,11 +500,6 @@
             "domain_name": "mkconsultants.je",
             "destination": "Krystal Hosting",
             "date": "2026-12-09 12:50:04"
-        },
-        {
-            "domain_name": "luraypeanut.com",
-            "destination": "Pressable",
-            "date": "2026-12-09 12:35:04"
         }
     ],
     "dailyMovedStat": {
@@ -1315,7 +1315,7 @@
         "2026-12-09": "205553"
     },
     "topDestinationHosts": {
-        "Pressable": 16404,
+        "Pressable": 16405,
         "Kinsta": 13885,
         "SiteGround": 8544,
         "Digital Ocean": 8323,
