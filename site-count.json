@@ -1,6 +1,11 @@
 {
-    "siteCount": 205594,
+    "siteCount": 205606,
     "recentlyMoved": [
+        {
+            "domain_name": "wprocket.com.au",
+            "destination": "WordPress.com",
+            "date": "2026-12-10 03:21:01"
+        },
         {
             "domain_name": "everywhere.homes",
             "destination": "Namecheap",
@@ -480,11 +485,6 @@
             "domain_name": "bphagency.com",
             "destination": "Pressable",
             "date": "2026-12-09 12:18:21"
-        },
-        {
-            "domain_name": "www.chippersinc.com",
-            "destination": "Pressable",
-            "date": "2026-12-09 11:58:36"
         },
         {
             "domain_name": "seascape-energy.com",
@@ -1319,14 +1319,14 @@
         "Kinsta": 13882,
         "SiteGround": 8544,
         "Digital Ocean": 8320,
-        "Hostinger": 6866,
+        "Hostinger": 6867,
         "Bluehost": 4991,
         "GoDaddy": 2042,
         "OVH": 1894,
         "BigScoots": 1467,
         "Namecheap": 1242,
         "Liquid Web": 1019,
-        "WordPress.com": 908,
+        "WordPress.com": 909,
         "GridPane": 836,
         "InMotion Hosting": 703,
         "IONOS": 633,
