@@ -1,10 +1,20 @@
 {
-    "siteCount": 205955,
+    "siteCount": 205971,
     "recentlyMoved": [
+        {
+            "domain_name": "doodleapplications.com",
+            "destination": "Hostinger",
+            "date": "2026-12-11 09:09:23"
+        },
         {
             "domain_name": "broadwayunited.org",
             "destination": "Hostinger",
             "date": "2026-12-11 08:34:34"
+        },
+        {
+            "domain_name": "lbkbridgeprogram.com",
+            "destination": "Namecheap",
+            "date": "2026-12-11 08:28:17"
         },
         {
             "domain_name": "bookkeepingforyou.net",
@@ -490,16 +500,6 @@
             "domain_name": "www.hometownplumbingtn.com",
             "destination": "Kinsta",
             "date": "2026-12-10 08:18:08"
-        },
-        {
-            "domain_name": "hartfordpm.com",
-            "destination": "Hostinger",
-            "date": "2026-12-10 07:37:52"
-        },
-        {
-            "domain_name": "europeansink.com",
-            "destination": "Digital Ocean",
-            "date": "2026-12-10 05:09:23"
         }
     ],
     "dailyMovedStat": {
@@ -1320,12 +1320,12 @@
         "Kinsta": 13909,
         "SiteGround": 8544,
         "Digital Ocean": 8327,
-        "Hostinger": 6871,
+        "Hostinger": 6873,
         "Bluehost": 4992,
         "GoDaddy": 2042,
         "OVH": 1899,
         "BigScoots": 1488,
-        "Namecheap": 1248,
+        "Namecheap": 1250,
         "Liquid Web": 1019,
         "WordPress.com": 913,
         "GridPane": 836,
