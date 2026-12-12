@@ -1,6 +1,11 @@
 {
-    "siteCount": 206258,
+    "siteCount": 206259,
     "recentlyMoved": [
+        {
+            "domain_name": "fbchowland.com",
+            "destination": "Kinsta",
+            "date": "2026-12-12 01:15:48"
+        },
         {
             "domain_name": "www.thomaspcarney.com",
             "destination": "Pressable",
@@ -495,11 +500,6 @@
             "domain_name": "www.frostymountaintreefarm.com",
             "destination": "Pressable",
             "date": "2026-12-10 23:51:43"
-        },
-        {
-            "domain_name": "ayfraymtetonvalley.com",
-            "destination": "Namecheap",
-            "date": "2026-12-10 23:41:40"
         }
     ],
     "dailyMovedStat": {
@@ -1318,7 +1318,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16451,
-        "Kinsta": 13922,
+        "Kinsta": 13923,
         "SiteGround": 8544,
         "Digital Ocean": 8334,
         "Hostinger": 6882,
