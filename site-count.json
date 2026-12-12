@@ -1,10 +1,15 @@
 {
-    "siteCount": 206386,
+    "siteCount": 206387,
     "recentlyMoved": [
         {
             "domain_name": "lbcofnwa.com",
             "destination": "Kinsta",
             "date": "2026-12-12 09:00:20"
+        },
+        {
+            "domain_name": "vuuren.com",
+            "destination": "Kinsta",
+            "date": "2026-12-12 08:55:18"
         },
         {
             "domain_name": "youthforroadsafety.org",
@@ -495,11 +500,6 @@
             "domain_name": "studio311yoga.com",
             "destination": "BigScoots",
             "date": "2026-12-11 16:30:42"
-        },
-        {
-            "domain_name": "cedarandsagestudios.com",
-            "destination": "BigScoots",
-            "date": "2026-12-11 16:07:39"
         }
     ],
     "dailyMovedStat": {
@@ -1318,7 +1318,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16452,
-        "Kinsta": 13972,
+        "Kinsta": 13973,
         "SiteGround": 8544,
         "Digital Ocean": 8334,
         "Hostinger": 6886,
