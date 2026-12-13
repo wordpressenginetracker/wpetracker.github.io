@@ -1,6 +1,11 @@
 {
-    "siteCount": 206725,
+    "siteCount": 206727,
     "recentlyMoved": [
+        {
+            "domain_name": "newlifecollinwood.com",
+            "destination": "Kinsta",
+            "date": "2026-12-13 13:40:48"
+        },
         {
             "domain_name": "kfistudios.com",
             "destination": "GoDaddy",
@@ -495,11 +500,6 @@
             "domain_name": "www.bettesgourmetfoods.com",
             "destination": "Kinsta",
             "date": "2026-12-12 11:24:35"
-        },
-        {
-            "domain_name": "pathwaysofwi.org",
-            "destination": "Pressable",
-            "date": "2026-12-12 11:15:10"
         }
     ],
     "dailyMovedStat": {
@@ -1319,7 +1319,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16467,
-        "Kinsta": 14026,
+        "Kinsta": 14027,
         "SiteGround": 8544,
         "Digital Ocean": 8337,
         "Hostinger": 6899,
