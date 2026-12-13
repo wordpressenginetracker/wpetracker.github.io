@@ -1,6 +1,21 @@
 {
-    "siteCount": 206727,
+    "siteCount": 206740,
     "recentlyMoved": [
+        {
+            "domain_name": "genesisdesign.io",
+            "destination": "GoDaddy",
+            "date": "2026-12-13 16:09:37"
+        },
+        {
+            "domain_name": "hbcshreveport.com",
+            "destination": "Kinsta",
+            "date": "2026-12-13 16:04:38"
+        },
+        {
+            "domain_name": "punjabibibletraining.com",
+            "destination": "Kinsta",
+            "date": "2026-12-13 15:29:59"
+        },
         {
             "domain_name": "newlifecollinwood.com",
             "destination": "Kinsta",
@@ -467,11 +482,6 @@
             "date": "2026-12-12 12:00:48"
         },
         {
-            "domain_name": "peachcrest.cc",
-            "destination": "Kinsta",
-            "date": "2026-12-12 11:55:40"
-        },
-        {
             "domain_name": "insuringyourlifestyle.com",
             "destination": "Pressable",
             "date": "2026-12-12 11:47:16"
@@ -487,19 +497,9 @@
             "date": "2026-12-12 11:41:45"
         },
         {
-            "domain_name": "gbcb.org",
-            "destination": "Kinsta",
-            "date": "2026-12-12 11:37:40"
-        },
-        {
             "domain_name": "www.eartechmusic.com",
             "destination": "Kinsta",
             "date": "2026-12-12 11:32:53"
-        },
-        {
-            "domain_name": "www.bettesgourmetfoods.com",
-            "destination": "Kinsta",
-            "date": "2026-12-12 11:24:35"
         }
     ],
     "dailyMovedStat": {
@@ -1319,12 +1319,12 @@
     },
     "topDestinationHosts": {
         "Pressable": 16467,
-        "Kinsta": 14027,
+        "Kinsta": 14029,
         "SiteGround": 8544,
         "Digital Ocean": 8337,
         "Hostinger": 6899,
         "Bluehost": 4998,
-        "GoDaddy": 2047,
+        "GoDaddy": 2048,
         "OVH": 1902,
         "BigScoots": 1518,
         "Namecheap": 1263,
