@@ -1,6 +1,11 @@
 {
-    "siteCount": 206783,
+    "siteCount": 206793,
     "recentlyMoved": [
+        {
+            "domain_name": "synel-americas.com",
+            "destination": "Hostinger",
+            "date": "2026-12-13 20:37:40"
+        },
         {
             "domain_name": "www.iag.biz",
             "destination": "OVH",
@@ -495,11 +500,6 @@
             "domain_name": "restaurantmartinwishart.co.uk",
             "destination": "IONOS",
             "date": "2026-12-12 11:41:45"
-        },
-        {
-            "domain_name": "www.eartechmusic.com",
-            "destination": "Kinsta",
-            "date": "2026-12-12 11:32:53"
         }
     ],
     "dailyMovedStat": {
@@ -1322,7 +1322,7 @@
         "Kinsta": 14030,
         "SiteGround": 8544,
         "Digital Ocean": 8337,
-        "Hostinger": 6899,
+        "Hostinger": 6900,
         "Bluehost": 4998,
         "GoDaddy": 2048,
         "OVH": 1903,
