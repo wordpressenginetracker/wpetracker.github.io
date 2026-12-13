@@ -1,6 +1,11 @@
 {
-    "siteCount": 206679,
+    "siteCount": 206690,
     "recentlyMoved": [
+        {
+            "domain_name": "fontlegend.com",
+            "destination": "Hostinger",
+            "date": "2026-12-13 07:10:33"
+        },
         {
             "domain_name": "cornerstonerbc.church",
             "destination": "Kinsta",
@@ -495,11 +500,6 @@
             "domain_name": "vuuren.com",
             "destination": "Kinsta",
             "date": "2026-12-12 08:55:18"
-        },
-        {
-            "domain_name": "youthforroadsafety.org",
-            "destination": "Pressable",
-            "date": "2026-12-12 08:54:03"
         }
     ],
     "dailyMovedStat": {
@@ -1322,7 +1322,7 @@
         "Kinsta": 14026,
         "SiteGround": 8544,
         "Digital Ocean": 8336,
-        "Hostinger": 6898,
+        "Hostinger": 6899,
         "Bluehost": 4998,
         "GoDaddy": 2046,
         "OVH": 1902,
