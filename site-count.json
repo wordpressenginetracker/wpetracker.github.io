@@ -1,6 +1,11 @@
 {
-    "siteCount": 206960,
+    "siteCount": 206969,
     "recentlyMoved": [
+        {
+            "domain_name": "shocktrades.com",
+            "destination": "Namecheap",
+            "date": "2026-12-14 20:38:18"
+        },
         {
             "domain_name": "havilandcorp.com",
             "destination": "Digital Ocean",
@@ -495,11 +500,6 @@
             "domain_name": "podium.group",
             "destination": "Kinsta",
             "date": "2026-12-12 15:32:39"
-        },
-        {
-            "domain_name": "pachs-chicago.org",
-            "destination": "BigScoots",
-            "date": "2026-12-12 15:25:07"
         }
     ],
     "dailyMovedStat": {
@@ -1328,7 +1328,7 @@
         "GoDaddy": 2048,
         "OVH": 1905,
         "BigScoots": 1518,
-        "Namecheap": 1268,
+        "Namecheap": 1269,
         "Liquid Web": 1020,
         "WordPress.com": 918,
         "GridPane": 838,
