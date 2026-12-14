@@ -1,6 +1,11 @@
 {
-    "siteCount": 206868,
+    "siteCount": 206874,
     "recentlyMoved": [
+        {
+            "domain_name": "stemcellarts.com",
+            "destination": "Namecheap",
+            "date": "2026-12-14 08:30:40"
+        },
         {
             "domain_name": "4ps.ai",
             "destination": "Namecheap",
@@ -495,11 +500,6 @@
             "domain_name": "mclean-contracting.ca",
             "destination": "Kinsta",
             "date": "2026-12-12 12:42:04"
-        },
-        {
-            "domain_name": "cumberlandconnect.org",
-            "destination": "Kinsta",
-            "date": "2026-12-12 12:36:23"
         }
     ],
     "dailyMovedStat": {
@@ -1328,7 +1328,7 @@
         "GoDaddy": 2048,
         "OVH": 1904,
         "BigScoots": 1518,
-        "Namecheap": 1266,
+        "Namecheap": 1267,
         "Liquid Web": 1020,
         "WordPress.com": 918,
         "GridPane": 838,
