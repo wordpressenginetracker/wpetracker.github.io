@@ -1,6 +1,11 @@
 {
-    "siteCount": 206927,
+    "siteCount": 206930,
     "recentlyMoved": [
+        {
+            "domain_name": "omniautoglass.com",
+            "destination": "Bluehost",
+            "date": "2026-12-14 18:02:30"
+        },
         {
             "domain_name": "www.esconsolutions.com",
             "destination": "Kinsta",
@@ -495,11 +500,6 @@
             "domain_name": "ourvisionary.prcc-chgo.org",
             "destination": "BigScoots",
             "date": "2026-12-12 15:12:13"
-        },
-        {
-            "domain_name": "flywithkula.com",
-            "destination": "Kinsta",
-            "date": "2026-12-12 15:10:29"
         }
     ],
     "dailyMovedStat": {
@@ -1324,7 +1324,7 @@
         "SiteGround": 8545,
         "Digital Ocean": 8338,
         "Hostinger": 6902,
-        "Bluehost": 4998,
+        "Bluehost": 4999,
         "GoDaddy": 2048,
         "OVH": 1905,
         "BigScoots": 1518,
