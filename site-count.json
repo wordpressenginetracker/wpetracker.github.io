@@ -1,10 +1,70 @@
 {
-    "siteCount": 207064,
+    "siteCount": 207104,
     "recentlyMoved": [
+        {
+            "domain_name": "mdgibson.com",
+            "destination": "Hostinger",
+            "date": "2026-12-15 13:25:51"
+        },
+        {
+            "domain_name": "tv.joycemeyer.org",
+            "destination": "BigScoots",
+            "date": "2026-12-15 13:23:48"
+        },
+        {
+            "domain_name": "mayempson.com",
+            "destination": "BigScoots",
+            "date": "2026-12-15 13:17:24"
+        },
+        {
+            "domain_name": "www.wesleyross.com",
+            "destination": "Hetzner Online",
+            "date": "2026-12-15 13:15:29"
+        },
+        {
+            "domain_name": "www.vangardtechnologies.com",
+            "destination": "Pressable",
+            "date": "2026-12-15 13:12:52"
+        },
+        {
+            "domain_name": "burgerweek.sevendaysvt.com",
+            "destination": "Pressable",
+            "date": "2026-12-15 12:51:23"
+        },
+        {
+            "domain_name": "merchantwharehouse.com",
+            "destination": "Pressable",
+            "date": "2026-12-15 12:50:00"
+        },
+        {
+            "domain_name": "malloyinsurancegroup.com",
+            "destination": "Pressable",
+            "date": "2026-12-15 12:43:57"
+        },
+        {
+            "domain_name": "dixiejukebox.com",
+            "destination": "Pressable",
+            "date": "2026-12-15 12:43:35"
+        },
+        {
+            "domain_name": "techjamvt.com",
+            "destination": "Pressable",
+            "date": "2026-12-15 12:37:57"
+        },
         {
             "domain_name": "reflectionsdermatology.com",
             "destination": "Kinsta",
             "date": "2026-12-15 12:24:27"
+        },
+        {
+            "domain_name": "www.schuylerco.com",
+            "destination": "Pressable",
+            "date": "2026-12-15 12:24:05"
+        },
+        {
+            "domain_name": "www.ogilvie.co.uk",
+            "destination": "Krystal Hosting",
+            "date": "2026-12-15 12:11:40"
         },
         {
             "domain_name": "www.artsynergique.ca",
@@ -427,39 +487,9 @@
             "date": "2026-12-12 17:39:25"
         },
         {
-            "domain_name": "ncapha.org",
-            "destination": "Hostinger",
-            "date": "2026-12-12 17:39:25"
-        },
-        {
-            "domain_name": "ncalhd.org",
-            "destination": "Hostinger",
-            "date": "2026-12-12 17:39:25"
-        },
-        {
-            "domain_name": "culliganwaternet.com",
-            "destination": "Kinsta",
-            "date": "2026-12-12 17:22:18"
-        },
-        {
             "domain_name": "ncpha.com",
             "destination": "Hostinger",
             "date": "2026-12-12 17:21:57"
-        },
-        {
-            "domain_name": "vanethanlevy.com",
-            "destination": "Namecheap",
-            "date": "2026-12-12 17:19:08"
-        },
-        {
-            "domain_name": "mcbaptistchurch.net",
-            "destination": "Kinsta",
-            "date": "2026-12-12 17:17:34"
-        },
-        {
-            "domain_name": "doesnetflixhave.com",
-            "destination": "Bluehost",
-            "date": "2026-12-12 17:17:16"
         },
         {
             "domain_name": "fbcmertens.com",
@@ -467,39 +497,9 @@
             "date": "2026-12-12 17:14:35"
         },
         {
-            "domain_name": "uniobranding.com",
-            "destination": "Pressable",
-            "date": "2026-12-12 17:02:24"
-        },
-        {
-            "domain_name": "unica.edu.ni",
-            "destination": "Pressable",
-            "date": "2026-12-12 17:02:24"
-        },
-        {
-            "domain_name": "www.westcounty.com",
-            "destination": "Pressable",
-            "date": "2026-12-12 17:01:39"
-        },
-        {
-            "domain_name": "tothekorowai.com",
-            "destination": "Kinsta",
-            "date": "2026-12-12 17:01:10"
-        },
-        {
             "domain_name": "wacoeco.org",
             "destination": "Namecheap",
             "date": "2026-12-12 16:59:48"
-        },
-        {
-            "domain_name": "mdresearch.org",
-            "destination": "Hostinger",
-            "date": "2026-12-12 16:37:03"
-        },
-        {
-            "domain_name": "dalyteusa.com",
-            "destination": "Kinsta",
-            "date": "2026-12-12 16:36:36"
         }
     ],
     "dailyMovedStat": {
@@ -1320,15 +1320,15 @@
         "2026-12-14": "206971"
     },
     "topDestinationHosts": {
-        "Pressable": 16476,
+        "Pressable": 16483,
         "Kinsta": 14034,
         "SiteGround": 8545,
         "Digital Ocean": 8342,
-        "Hostinger": 6905,
+        "Hostinger": 6906,
         "Bluehost": 5000,
         "GoDaddy": 2048,
         "OVH": 1905,
-        "BigScoots": 1518,
+        "BigScoots": 1519,
         "Namecheap": 1274,
         "Liquid Web": 1020,
         "WordPress.com": 919,
@@ -1336,7 +1336,7 @@
         "InMotion Hosting": 706,
         "IONOS": 636,
         "DreamHost": 610,
-        "Hetzner Online": 600,
+        "Hetzner Online": 601,
         "Elementor Hosting": 584,
         "A2 Hosting": 496,
         "HostGator": 406
