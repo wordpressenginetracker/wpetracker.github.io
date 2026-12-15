@@ -1,10 +1,15 @@
 {
-    "siteCount": 207192,
+    "siteCount": 207199,
     "recentlyMoved": [
         {
             "domain_name": "michaelamantarian.com",
             "destination": "BigScoots",
             "date": "2026-12-15 17:32:57"
+        },
+        {
+            "domain_name": "ontariosupseries.com",
+            "destination": "Kinsta",
+            "date": "2026-12-15 17:28:58"
         },
         {
             "domain_name": "www.urologyclinicpc.com",
@@ -495,11 +500,6 @@
             "domain_name": "www.squamartworkshops.com",
             "destination": "Kinsta",
             "date": "2026-12-13 04:09:17"
-        },
-        {
-            "domain_name": "vignalawgroup.com",
-            "destination": "Hostinger",
-            "date": "2026-12-13 04:00:03"
         }
     ],
     "dailyMovedStat": {
@@ -1321,7 +1321,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16492,
-        "Kinsta": 14043,
+        "Kinsta": 14044,
         "SiteGround": 8545,
         "Digital Ocean": 8347,
         "Hostinger": 6909,
