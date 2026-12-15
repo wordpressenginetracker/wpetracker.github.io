@@ -1,6 +1,11 @@
 {
-    "siteCount": 207003,
+    "siteCount": 207010,
     "recentlyMoved": [
+        {
+            "domain_name": "spectralops.io",
+            "destination": "Namecheap",
+            "date": "2026-12-15 04:29:10"
+        },
         {
             "domain_name": "www.kelkoogroup.com",
             "destination": "Hostinger",
@@ -460,11 +465,6 @@
             "domain_name": "inspireageneration.com",
             "destination": "Kinsta",
             "date": "2026-12-12 16:22:06"
-        },
-        {
-            "domain_name": "www.fpca.net",
-            "destination": "Kinsta",
-            "date": "2026-12-12 16:17:04"
         },
         {
             "domain_name": "boricuahumanrights.org",
@@ -1329,7 +1329,7 @@
         "GoDaddy": 2048,
         "OVH": 1905,
         "BigScoots": 1518,
-        "Namecheap": 1269,
+        "Namecheap": 1270,
         "Liquid Web": 1020,
         "WordPress.com": 918,
         "GridPane": 838,
