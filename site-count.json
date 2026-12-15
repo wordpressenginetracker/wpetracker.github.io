@@ -1,6 +1,11 @@
 {
-    "siteCount": 206993,
+    "siteCount": 207003,
     "recentlyMoved": [
+        {
+            "domain_name": "www.kelkoogroup.com",
+            "destination": "Hostinger",
+            "date": "2026-12-15 04:24:51"
+        },
         {
             "domain_name": "caringlikenicholas.org",
             "destination": "Bluehost",
@@ -480,11 +485,6 @@
             "domain_name": "riverwoodsquare.com",
             "destination": "Pressable",
             "date": "2026-12-12 16:00:43"
-        },
-        {
-            "domain_name": "www.easthumboldtparkcaac.org",
-            "destination": "BigScoots",
-            "date": "2026-12-12 15:51:09"
         },
         {
             "domain_name": "reneemcgregor.com",
@@ -1324,7 +1324,7 @@
         "Kinsta": 14032,
         "SiteGround": 8545,
         "Digital Ocean": 8340,
-        "Hostinger": 6903,
+        "Hostinger": 6904,
         "Bluehost": 5000,
         "GoDaddy": 2048,
         "OVH": 1905,
