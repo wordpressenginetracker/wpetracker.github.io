@@ -1,6 +1,11 @@
 {
-    "siteCount": 207342,
+    "siteCount": 207346,
     "recentlyMoved": [
+        {
+            "domain_name": "fdwa.com.au",
+            "destination": "Pressable",
+            "date": "2026-12-16 01:55:02"
+        },
         {
             "domain_name": "cariatilaw.ca",
             "destination": "Hostinger",
@@ -495,11 +500,6 @@
             "domain_name": "spectralops.io",
             "destination": "Namecheap",
             "date": "2026-12-15 04:29:10"
-        },
-        {
-            "domain_name": "www.kelkoogroup.com",
-            "destination": "Hostinger",
-            "date": "2026-12-15 04:24:51"
         }
     ],
     "dailyMovedStat": {
@@ -1321,7 +1321,7 @@
         "2026-12-15": "207299"
     },
     "topDestinationHosts": {
-        "Pressable": 16500,
+        "Pressable": 16501,
         "Kinsta": 14059,
         "SiteGround": 8545,
         "Digital Ocean": 8355,
