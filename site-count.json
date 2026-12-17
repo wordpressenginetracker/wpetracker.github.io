@@ -1,10 +1,20 @@
 {
-    "siteCount": 208107,
+    "siteCount": 208112,
     "recentlyMoved": [
+        {
+            "domain_name": "faithrowleyphotos.com",
+            "destination": "BigScoots",
+            "date": "2026-12-17 21:28:28"
+        },
         {
             "domain_name": "luxcophotos.com",
             "destination": "BigScoots",
             "date": "2026-12-17 21:22:48"
+        },
+        {
+            "domain_name": "everylittleword.co",
+            "destination": "Kinsta",
+            "date": "2026-12-17 21:08:24"
         },
         {
             "domain_name": "loredds.com",
@@ -490,16 +500,6 @@
             "domain_name": "ls-kirjastot.fi",
             "destination": "Hetzner Online",
             "date": "2026-12-17 05:03:48"
-        },
-        {
-            "domain_name": "branchesart.com",
-            "destination": "Bluehost",
-            "date": "2026-12-17 03:56:37"
-        },
-        {
-            "domain_name": "mtrends.io",
-            "destination": "Namecheap",
-            "date": "2026-12-17 01:18:45"
         }
     ],
     "dailyMovedStat": {
@@ -1323,14 +1323,14 @@
     },
     "topDestinationHosts": {
         "Pressable": 16553,
-        "Kinsta": 14128,
+        "Kinsta": 14129,
         "SiteGround": 8545,
         "Digital Ocean": 8376,
         "Hostinger": 6935,
         "Bluehost": 5005,
         "GoDaddy": 2052,
         "OVH": 1911,
-        "BigScoots": 1555,
+        "BigScoots": 1556,
         "Namecheap": 1283,
         "Liquid Web": 1022,
         "WordPress.com": 921,
