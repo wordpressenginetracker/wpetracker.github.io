@@ -1,6 +1,21 @@
 {
-    "siteCount": 207893,
+    "siteCount": 207902,
     "recentlyMoved": [
+        {
+            "domain_name": "nexlaunch.com",
+            "destination": "Hostinger",
+            "date": "2026-12-17 13:53:30"
+        },
+        {
+            "domain_name": "failsafeadvisers.com",
+            "destination": "Pressable",
+            "date": "2026-12-17 13:44:57"
+        },
+        {
+            "domain_name": "vermontpaintcraftsmen.com",
+            "destination": "Pressable",
+            "date": "2026-12-17 13:40:28"
+        },
         {
             "domain_name": "edmooreinsurance.com",
             "destination": "Pressable",
@@ -20,6 +35,11 @@
             "domain_name": "thrushinsurance.com",
             "destination": "Pressable",
             "date": "2026-12-17 13:10:24"
+        },
+        {
+            "domain_name": "walkerinsuranceservices.net",
+            "destination": "Pressable",
+            "date": "2026-12-17 13:01:29"
         },
         {
             "domain_name": "dascoins.com",
@@ -480,26 +500,6 @@
             "domain_name": "unique-interactions.com",
             "destination": "Hostinger",
             "date": "2026-12-16 17:05:50"
-        },
-        {
-            "domain_name": "dmariebeauty.com",
-            "destination": "BigScoots",
-            "date": "2026-12-16 17:02:40"
-        },
-        {
-            "domain_name": "totalcostinvolved.com",
-            "destination": "Pressable",
-            "date": "2026-12-16 16:53:31"
-        },
-        {
-            "domain_name": "crunch-it-creative.com",
-            "destination": "BigScoots",
-            "date": "2026-12-16 16:45:12"
-        },
-        {
-            "domain_name": "mealsonwheelswesternmichigan.org",
-            "destination": "BigScoots",
-            "date": "2026-12-16 16:44:00"
         }
     ],
     "dailyMovedStat": {
@@ -1322,11 +1322,11 @@
         "2026-12-16": "207700"
     },
     "topDestinationHosts": {
-        "Pressable": 16533,
+        "Pressable": 16536,
         "Kinsta": 14114,
         "SiteGround": 8545,
         "Digital Ocean": 8374,
-        "Hostinger": 6930,
+        "Hostinger": 6931,
         "Bluehost": 5004,
         "GoDaddy": 2049,
         "OVH": 1910,
