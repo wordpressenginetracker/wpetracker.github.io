@@ -1,6 +1,11 @@
 {
-    "siteCount": 208112,
+    "siteCount": 208123,
     "recentlyMoved": [
+        {
+            "domain_name": "www.globalgolfpost.com",
+            "destination": "Kinsta",
+            "date": "2026-12-18 00:33:04"
+        },
         {
             "domain_name": "faithrowleyphotos.com",
             "destination": "BigScoots",
@@ -495,11 +500,6 @@
             "domain_name": "elevatefunctionalmed.com",
             "destination": "GridPane",
             "date": "2026-12-17 05:11:36"
-        },
-        {
-            "domain_name": "ls-kirjastot.fi",
-            "destination": "Hetzner Online",
-            "date": "2026-12-17 05:03:48"
         }
     ],
     "dailyMovedStat": {
@@ -1324,7 +1324,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16553,
-        "Kinsta": 14129,
+        "Kinsta": 14130,
         "SiteGround": 8545,
         "Digital Ocean": 8376,
         "Hostinger": 6935,
