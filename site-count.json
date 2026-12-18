@@ -1,10 +1,30 @@
 {
-    "siteCount": 208467,
+    "siteCount": 208474,
     "recentlyMoved": [
+        {
+            "domain_name": "oarinc.net",
+            "destination": "Pressable",
+            "date": "2026-12-18 21:57:37"
+        },
+        {
+            "domain_name": "wholesale.johnhenrysfp.com",
+            "destination": "Pressable",
+            "date": "2026-12-18 21:46:01"
+        },
         {
             "domain_name": "drbriandouglas.com",
             "destination": "Kinsta",
             "date": "2026-12-18 21:35:56"
+        },
+        {
+            "domain_name": "whittierpropertymanagement.com",
+            "destination": "Wordify",
+            "date": "2026-12-18 21:17:39"
+        },
+        {
+            "domain_name": "waves-seafood.com",
+            "destination": "Kinsta",
+            "date": "2026-12-18 21:09:37"
         },
         {
             "domain_name": "vancouvercanadahomes.com",
@@ -472,11 +492,6 @@
             "date": "2026-12-17 20:44:53"
         },
         {
-            "domain_name": "indigoinkwell.com",
-            "destination": "BigScoots",
-            "date": "2026-12-17 20:42:21"
-        },
-        {
             "domain_name": "leatexas.com",
             "destination": "Hostinger",
             "date": "2026-12-17 20:25:53"
@@ -485,21 +500,6 @@
             "domain_name": "www.mjhspalliativeinstitute.org",
             "destination": "Liquid Web",
             "date": "2026-12-17 20:04:47"
-        },
-        {
-            "domain_name": "islanddreamsworldtravel.com",
-            "destination": "OVH",
-            "date": "2026-12-17 19:58:20"
-        },
-        {
-            "domain_name": "beattyinsurance.com",
-            "destination": "Pressable",
-            "date": "2026-12-17 19:57:47"
-        },
-        {
-            "domain_name": "hollywoodhairsalonandspa.com",
-            "destination": "Digital Ocean",
-            "date": "2026-12-17 19:47:30"
         }
     ],
     "dailyMovedStat": {
@@ -1323,14 +1323,14 @@
         "2026-12-17": "208112"
     },
     "topDestinationHosts": {
-        "Pressable": 16567,
-        "Kinsta": 14160,
+        "Pressable": 16569,
+        "Kinsta": 14161,
         "SiteGround": 8545,
         "Digital Ocean": 8392,
         "Hostinger": 6942,
         "Bluehost": 5007,
         "GoDaddy": 2053,
-        "OVH": 1915,
+        "OVH": 1916,
         "BigScoots": 1558,
         "Namecheap": 1284,
         "Liquid Web": 1023,
