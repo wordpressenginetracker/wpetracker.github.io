@@ -1,6 +1,11 @@
 {
-    "siteCount": 208274,
+    "siteCount": 208284,
     "recentlyMoved": [
+        {
+            "domain_name": "myersinsuranceagency.com",
+            "destination": "Pressable",
+            "date": "2026-12-18 13:31:16"
+        },
         {
             "domain_name": "mcardleins.com",
             "destination": "Pressable",
@@ -485,11 +490,6 @@
             "domain_name": "edmooreinsurance.com",
             "destination": "Pressable",
             "date": "2026-12-17 13:36:42"
-        },
-        {
-            "domain_name": "timothywsloan.com",
-            "destination": "Hostinger",
-            "date": "2026-12-17 13:23:23"
         },
         {
             "domain_name": "trunorthinsurance.com",
@@ -1323,7 +1323,7 @@
         "2026-12-17": "208112"
     },
     "topDestinationHosts": {
-        "Pressable": 16565,
+        "Pressable": 16566,
         "Kinsta": 14142,
         "SiteGround": 8545,
         "Digital Ocean": 8380,
