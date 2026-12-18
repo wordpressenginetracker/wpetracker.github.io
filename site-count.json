@@ -1,10 +1,15 @@
 {
-    "siteCount": 208207,
+    "siteCount": 208214,
     "recentlyMoved": [
         {
             "domain_name": "denveravguy.com",
             "destination": "Kinsta",
             "date": "2026-12-18 09:28:27"
+        },
+        {
+            "domain_name": "northshoremyrtlebeach.com",
+            "destination": "Pressable",
+            "date": "2026-12-18 09:25:05"
         },
         {
             "domain_name": "missoulapropertymanagement.com",
@@ -455,11 +460,6 @@
             "domain_name": "www.mcdonaldinjurylaw.com",
             "destination": "GridPane",
             "date": "2026-12-17 12:15:15"
-        },
-        {
-            "domain_name": "www.jamiearoy.com",
-            "destination": "Pressable",
-            "date": "2026-12-17 12:14:03"
         },
         {
             "domain_name": "www.penzatoinsurance.com",
@@ -1323,7 +1323,7 @@
         "2026-12-17": "208112"
     },
     "topDestinationHosts": {
-        "Pressable": 16555,
+        "Pressable": 16556,
         "Kinsta": 14138,
         "SiteGround": 8545,
         "Digital Ocean": 8378,
