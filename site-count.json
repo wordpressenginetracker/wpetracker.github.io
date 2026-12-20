@@ -1,6 +1,11 @@
 {
-    "siteCount": 208997,
+    "siteCount": 208999,
     "recentlyMoved": [
+        {
+            "domain_name": "viewcrete.com",
+            "destination": "GoDaddy",
+            "date": "2026-12-20 17:46:42"
+        },
         {
             "domain_name": "meditatiocentrelondon.org",
             "destination": "Bluehost",
@@ -495,11 +500,6 @@
             "domain_name": "torontorestaurantbrokers.ca",
             "destination": "OVH",
             "date": "2026-12-18 21:05:18"
-        },
-        {
-            "domain_name": "dillonandcompany.com",
-            "destination": "Kinsta",
-            "date": "2026-12-18 21:03:38"
         }
     ],
     "dailyMovedStat": {
@@ -1331,7 +1331,7 @@
         "Digital Ocean": 8404,
         "Hostinger": 6949,
         "Bluehost": 5011,
-        "GoDaddy": 2055,
+        "GoDaddy": 2056,
         "OVH": 1920,
         "BigScoots": 1564,
         "Namecheap": 1294,
