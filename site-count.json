@@ -1,6 +1,11 @@
 {
-    "siteCount": 208875,
+    "siteCount": 208890,
     "recentlyMoved": [
+        {
+            "domain_name": "modernlifets.com",
+            "destination": "GoDaddy",
+            "date": "2026-12-20 01:38:06"
+        },
         {
             "domain_name": "recesstravelco.com",
             "destination": "Namecheap",
@@ -495,11 +500,6 @@
             "domain_name": "www.accessadventure.net",
             "destination": "Hostinger",
             "date": "2026-12-18 19:32:19"
-        },
-        {
-            "domain_name": "ohiozoos.com",
-            "destination": "Digital Ocean",
-            "date": "2026-12-18 17:37:41"
         }
     ],
     "dailyMovedStat": {
@@ -1331,7 +1331,7 @@
         "Digital Ocean": 8403,
         "Hostinger": 6949,
         "Bluehost": 5007,
-        "GoDaddy": 2053,
+        "GoDaddy": 2054,
         "OVH": 1920,
         "BigScoots": 1564,
         "Namecheap": 1291,
