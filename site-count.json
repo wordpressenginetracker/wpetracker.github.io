@@ -1,6 +1,11 @@
 {
-    "siteCount": 208983,
+    "siteCount": 208997,
     "recentlyMoved": [
+        {
+            "domain_name": "meditatiocentrelondon.org",
+            "destination": "Bluehost",
+            "date": "2026-12-20 17:28:37"
+        },
         {
             "domain_name": "greenytakes.com",
             "destination": "Namecheap",
@@ -485,11 +490,6 @@
             "domain_name": "trendbuilders.com",
             "destination": "Kinsta",
             "date": "2026-12-18 21:08:57"
-        },
-        {
-            "domain_name": "thecaricatureguy.com",
-            "destination": "Kinsta",
-            "date": "2026-12-18 21:08:00"
         },
         {
             "domain_name": "torontorestaurantbrokers.ca",
@@ -1330,7 +1330,7 @@
         "SiteGround": 8545,
         "Digital Ocean": 8404,
         "Hostinger": 6949,
-        "Bluehost": 5009,
+        "Bluehost": 5011,
         "GoDaddy": 2055,
         "OVH": 1920,
         "BigScoots": 1564,
