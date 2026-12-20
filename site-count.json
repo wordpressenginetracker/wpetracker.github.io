@@ -1,6 +1,16 @@
 {
-    "siteCount": 208999,
+    "siteCount": 209037,
     "recentlyMoved": [
+        {
+            "domain_name": "andrea-davis.com",
+            "destination": "OVH",
+            "date": "2026-12-20 20:08:15"
+        },
+        {
+            "domain_name": "www.mdrealestatesd.com",
+            "destination": "Kinsta",
+            "date": "2026-12-20 19:51:31"
+        },
         {
             "domain_name": "viewcrete.com",
             "destination": "GoDaddy",
@@ -472,11 +482,6 @@
             "date": "2026-12-18 21:46:01"
         },
         {
-            "domain_name": "drbriandouglas.com",
-            "destination": "Kinsta",
-            "date": "2026-12-18 21:35:56"
-        },
-        {
             "domain_name": "whittierpropertymanagement.com",
             "destination": "Wordify",
             "date": "2026-12-18 21:17:39"
@@ -495,11 +500,6 @@
             "domain_name": "trendbuilders.com",
             "destination": "Kinsta",
             "date": "2026-12-18 21:08:57"
-        },
-        {
-            "domain_name": "torontorestaurantbrokers.ca",
-            "destination": "OVH",
-            "date": "2026-12-18 21:05:18"
         }
     ],
     "dailyMovedStat": {
@@ -1326,14 +1326,14 @@
     },
     "topDestinationHosts": {
         "Pressable": 16585,
-        "Kinsta": 14185,
+        "Kinsta": 14187,
         "SiteGround": 8545,
         "Digital Ocean": 8404,
-        "Hostinger": 6949,
+        "Hostinger": 6951,
         "Bluehost": 5011,
         "GoDaddy": 2056,
-        "OVH": 1920,
-        "BigScoots": 1564,
+        "OVH": 1921,
+        "BigScoots": 1565,
         "Namecheap": 1294,
         "Liquid Web": 1023,
         "WordPress.com": 926,
