@@ -1,6 +1,31 @@
 {
-    "siteCount": 209226,
+    "siteCount": 209241,
     "recentlyMoved": [
+        {
+            "domain_name": "theandrewmcdonald.com",
+            "destination": "Hetzner Online",
+            "date": "2026-12-21 21:25:23"
+        },
+        {
+            "domain_name": "colonial-agency.com",
+            "destination": "Pressable",
+            "date": "2026-12-21 21:08:26"
+        },
+        {
+            "domain_name": "landseadev.com",
+            "destination": "Hetzner Online",
+            "date": "2026-12-21 21:04:55"
+        },
+        {
+            "domain_name": "lakeshoreinsurance.com",
+            "destination": "Pressable",
+            "date": "2026-12-21 20:50:33"
+        },
+        {
+            "domain_name": "lyonslandscaping.net",
+            "destination": "Kinsta",
+            "date": "2026-12-21 20:35:27"
+        },
         {
             "domain_name": "clickacard.co.il",
             "destination": "Hostinger",
@@ -475,31 +500,6 @@
             "domain_name": "nhcellardoors.com",
             "destination": "Kinsta",
             "date": "2026-12-19 09:02:42"
-        },
-        {
-            "domain_name": "stoltbygg.se",
-            "destination": "Digital Ocean",
-            "date": "2026-12-19 09:02:15"
-        },
-        {
-            "domain_name": "tamatoimii.fi",
-            "destination": "Hetzner Online",
-            "date": "2026-12-19 08:41:07"
-        },
-        {
-            "domain_name": "hochtief-pppsolutions.uk",
-            "destination": "Hetzner Online",
-            "date": "2026-12-19 08:04:29"
-        },
-        {
-            "domain_name": "bestcricketstore.com",
-            "destination": "Pressable",
-            "date": "2026-12-19 07:51:33"
-        },
-        {
-            "domain_name": "platslagareskinnskatteberg.se",
-            "destination": "Digital Ocean",
-            "date": "2026-12-19 07:21:59"
         }
     ],
     "dailyMovedStat": {
@@ -1326,8 +1326,8 @@
         "2026-12-20": "209044"
     },
     "topDestinationHosts": {
-        "Pressable": 16588,
-        "Kinsta": 14190,
+        "Pressable": 16590,
+        "Kinsta": 14191,
         "SiteGround": 8545,
         "Digital Ocean": 8404,
         "Hostinger": 6960,
@@ -1341,8 +1341,8 @@
         "GridPane": 840,
         "InMotion Hosting": 709,
         "IONOS": 642,
+        "Hetzner Online": 612,
         "DreamHost": 611,
-        "Hetzner Online": 610,
         "Elementor Hosting": 584,
         "A2 Hosting": 496,
         "HostGator": 407
