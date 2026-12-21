@@ -1,6 +1,11 @@
 {
-    "siteCount": 209104,
+    "siteCount": 209113,
     "recentlyMoved": [
+        {
+            "domain_name": "afzeee.com",
+            "destination": "Hostinger",
+            "date": "2026-12-21 07:19:44"
+        },
         {
             "domain_name": "sonayandco.com",
             "destination": "Hostinger",
@@ -495,11 +500,6 @@
             "domain_name": "jessicamehringauthor.com",
             "destination": "Kinsta",
             "date": "2026-12-19 00:00:41"
-        },
-        {
-            "domain_name": "www.vincentlegalservices.com",
-            "destination": "Kinsta",
-            "date": "2026-12-18 23:31:51"
         }
     ],
     "dailyMovedStat": {
@@ -1330,7 +1330,7 @@
         "Kinsta": 14189,
         "SiteGround": 8545,
         "Digital Ocean": 8404,
-        "Hostinger": 6953,
+        "Hostinger": 6954,
         "Bluehost": 5011,
         "GoDaddy": 2056,
         "OVH": 1921,
