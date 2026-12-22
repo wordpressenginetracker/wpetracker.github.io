@@ -1,6 +1,11 @@
 {
-    "siteCount": 209242,
+    "siteCount": 209251,
     "recentlyMoved": [
+        {
+            "domain_name": "www.gardengear.com.au",
+            "destination": "Hostinger",
+            "date": "2026-12-22 00:24:33"
+        },
         {
             "domain_name": "theandrewmcdonald.com",
             "destination": "Hetzner Online",
@@ -495,11 +500,6 @@
             "domain_name": "amandajoyphotography.net",
             "destination": "BigScoots",
             "date": "2026-12-19 11:24:04"
-        },
-        {
-            "domain_name": "nhcellardoors.com",
-            "destination": "Kinsta",
-            "date": "2026-12-19 09:02:42"
         }
     ],
     "dailyMovedStat": {
@@ -1330,8 +1330,8 @@
         "Pressable": 16590,
         "Kinsta": 14191,
         "SiteGround": 8545,
-        "Digital Ocean": 8404,
-        "Hostinger": 6960,
+        "Digital Ocean": 8405,
+        "Hostinger": 6961,
         "Bluehost": 5013,
         "GoDaddy": 2057,
         "OVH": 1921,
