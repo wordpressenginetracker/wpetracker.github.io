@@ -1,6 +1,16 @@
 {
-    "siteCount": 209380,
+    "siteCount": 209389,
     "recentlyMoved": [
+        {
+            "domain_name": "nccnashville.com",
+            "destination": "Hostinger",
+            "date": "2026-12-22 13:50:01"
+        },
+        {
+            "domain_name": "fasadexdesign.com",
+            "destination": "Kinsta",
+            "date": "2026-12-22 13:35:28"
+        },
         {
             "domain_name": "vallegroup.com",
             "destination": "Kinsta",
@@ -490,16 +500,6 @@
             "domain_name": "drpatrickowen.com",
             "destination": "OVH",
             "date": "2026-12-19 12:56:42"
-        },
-        {
-            "domain_name": "townerfiltration.com",
-            "destination": "Namecheap",
-            "date": "2026-12-19 12:55:39"
-        },
-        {
-            "domain_name": "thesocialbroker.com",
-            "destination": "BigScoots",
-            "date": "2026-12-19 12:41:30"
         }
     ],
     "dailyMovedStat": {
@@ -1328,10 +1328,10 @@
     },
     "topDestinationHosts": {
         "Pressable": 16594,
-        "Kinsta": 14193,
+        "Kinsta": 14195,
         "SiteGround": 8545,
         "Digital Ocean": 8409,
-        "Hostinger": 6965,
+        "Hostinger": 6966,
         "Bluehost": 5014,
         "GoDaddy": 2057,
         "OVH": 1921,
