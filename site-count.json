@@ -1,6 +1,11 @@
 {
-    "siteCount": 209265,
+    "siteCount": 209268,
     "recentlyMoved": [
+        {
+            "domain_name": "wccm.org",
+            "destination": "Bluehost",
+            "date": "2026-12-22 01:53:02"
+        },
         {
             "domain_name": "www.textifab.com",
             "destination": "Kinsta",
@@ -480,11 +485,6 @@
             "domain_name": "rentintegrity.com",
             "destination": "Pressable",
             "date": "2026-12-19 11:51:49"
-        },
-        {
-            "domain_name": "abettercarolina.com",
-            "destination": "Kinsta",
-            "date": "2026-12-19 11:51:00"
         },
         {
             "domain_name": "peelerpools.com",
@@ -1332,7 +1332,7 @@
         "SiteGround": 8545,
         "Digital Ocean": 8405,
         "Hostinger": 6961,
-        "Bluehost": 5013,
+        "Bluehost": 5014,
         "GoDaddy": 2057,
         "OVH": 1921,
         "BigScoots": 1566,
