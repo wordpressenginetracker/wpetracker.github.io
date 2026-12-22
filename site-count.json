@@ -1,6 +1,11 @@
 {
-    "siteCount": 209251,
+    "siteCount": 209265,
     "recentlyMoved": [
+        {
+            "domain_name": "www.textifab.com",
+            "destination": "Kinsta",
+            "date": "2026-12-22 01:16:10"
+        },
         {
             "domain_name": "www.gardengear.com.au",
             "destination": "Hostinger",
@@ -470,11 +475,6 @@
             "domain_name": "www.mappingtheleft.com",
             "destination": "Kinsta",
             "date": "2026-12-19 11:54:56"
-        },
-        {
-            "domain_name": "fixmycf.com",
-            "destination": "Namecheap",
-            "date": "2026-12-19 11:52:08"
         },
         {
             "domain_name": "rentintegrity.com",
@@ -1328,7 +1328,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16590,
-        "Kinsta": 14191,
+        "Kinsta": 14192,
         "SiteGround": 8545,
         "Digital Ocean": 8405,
         "Hostinger": 6961,
