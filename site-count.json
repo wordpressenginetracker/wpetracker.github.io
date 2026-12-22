@@ -1,6 +1,11 @@
 {
-    "siteCount": 209466,
+    "siteCount": 209474,
     "recentlyMoved": [
+        {
+            "domain_name": "northstarext.com",
+            "destination": "Kinsta",
+            "date": "2026-12-22 17:47:08"
+        },
         {
             "domain_name": "drsouders.com",
             "destination": "Namecheap",
@@ -15,6 +20,11 @@
             "domain_name": "eastandwestdesigns.com",
             "destination": "BigScoots",
             "date": "2026-12-22 17:29:05"
+        },
+        {
+            "domain_name": "newagedevelopmentgroup.com",
+            "destination": "IONOS",
+            "date": "2026-12-22 17:27:31"
         },
         {
             "domain_name": "myersbenner.com",
@@ -490,16 +500,6 @@
             "domain_name": "welcomehm.com",
             "destination": "Wordify",
             "date": "2026-12-19 21:09:30"
-        },
-        {
-            "domain_name": "maestral.org",
-            "destination": "Kinsta",
-            "date": "2026-12-19 20:38:44"
-        },
-        {
-            "domain_name": "cretecarrier.com",
-            "destination": "Digital Ocean",
-            "date": "2026-12-19 20:29:59"
         }
     ],
     "dailyMovedStat": {
@@ -1327,8 +1327,8 @@
         "2026-12-21": "209242"
     },
     "topDestinationHosts": {
-        "Pressable": 16596,
-        "Kinsta": 14200,
+        "Pressable": 16597,
+        "Kinsta": 14201,
         "SiteGround": 8545,
         "Digital Ocean": 8410,
         "Hostinger": 6969,
@@ -1341,7 +1341,7 @@
         "WordPress.com": 927,
         "GridPane": 840,
         "InMotion Hosting": 709,
-        "IONOS": 642,
+        "IONOS": 643,
         "Hetzner Online": 612,
         "DreamHost": 611,
         "Elementor Hosting": 584,
