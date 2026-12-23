@@ -1,6 +1,26 @@
 {
-    "siteCount": 209588,
+    "siteCount": 209607,
     "recentlyMoved": [
+        {
+            "domain_name": "www.elitepaintingkansascity.com",
+            "destination": "Hostinger",
+            "date": "2026-12-23 00:24:22"
+        },
+        {
+            "domain_name": "guardianplumbers.com",
+            "destination": "Hostinger",
+            "date": "2026-12-22 23:56:30"
+        },
+        {
+            "domain_name": "genosclothiers.com",
+            "destination": "Hostinger",
+            "date": "2026-12-22 23:36:36"
+        },
+        {
+            "domain_name": "www.ajoa.asn.au",
+            "destination": "HostGator",
+            "date": "2026-12-22 23:09:36"
+        },
         {
             "domain_name": "dlslawfirm.com",
             "destination": "IONOS",
@@ -480,26 +500,6 @@
             "domain_name": "www.mdrealestatesd.com",
             "destination": "Kinsta",
             "date": "2026-12-20 19:51:31"
-        },
-        {
-            "domain_name": "viewcrete.com",
-            "destination": "GoDaddy",
-            "date": "2026-12-20 17:46:42"
-        },
-        {
-            "domain_name": "meditatiocentrelondon.org",
-            "destination": "Bluehost",
-            "date": "2026-12-20 17:28:37"
-        },
-        {
-            "domain_name": "greenytakes.com",
-            "destination": "Namecheap",
-            "date": "2026-12-20 16:13:15"
-        },
-        {
-            "domain_name": "bonnevauxwccm.org",
-            "destination": "Bluehost",
-            "date": "2026-12-20 16:08:15"
         }
     ],
     "dailyMovedStat": {
@@ -1332,7 +1332,7 @@
         "Kinsta": 14207,
         "SiteGround": 8545,
         "Digital Ocean": 8410,
-        "Hostinger": 6971,
+        "Hostinger": 6974,
         "Bluehost": 5014,
         "GoDaddy": 2057,
         "OVH": 1921,
@@ -1347,7 +1347,7 @@
         "DreamHost": 611,
         "Elementor Hosting": 584,
         "A2 Hosting": 496,
-        "HostGator": 407
+        "HostGator": 408
     },
     "dailyTotalStat": {
         "2024-09-21": "745273",
