@@ -1,6 +1,11 @@
 {
-    "siteCount": 209646,
+    "siteCount": 209659,
     "recentlyMoved": [
+        {
+            "domain_name": "sugacane.uk",
+            "destination": "Kinsta",
+            "date": "2026-12-23 05:07:04"
+        },
         {
             "domain_name": "insognacpa.com",
             "destination": "Hostinger",
@@ -10,6 +15,16 @@
             "domain_name": "serenityarts.org",
             "destination": "Hostinger",
             "date": "2026-12-23 04:33:25"
+        },
+        {
+            "domain_name": "www.pacementalhealthhouston.com",
+            "destination": "Namecheap",
+            "date": "2026-12-23 04:31:36"
+        },
+        {
+            "domain_name": "subdecay.com",
+            "destination": "Kinsta",
+            "date": "2026-12-23 04:28:25"
         },
         {
             "domain_name": "insura4you.com",
@@ -485,21 +500,6 @@
             "domain_name": "afzeee.com",
             "destination": "Hostinger",
             "date": "2026-12-21 07:19:44"
-        },
-        {
-            "domain_name": "sonayandco.com",
-            "destination": "Hostinger",
-            "date": "2026-12-21 04:47:49"
-        },
-        {
-            "domain_name": "sylviemccracken.com",
-            "destination": "Kinsta",
-            "date": "2026-12-21 01:10:15"
-        },
-        {
-            "domain_name": "www.wisbank.com",
-            "destination": "Pressable",
-            "date": "2026-12-21 00:34:03"
         }
     ],
     "dailyMovedStat": {
@@ -1329,15 +1329,15 @@
     },
     "topDestinationHosts": {
         "Pressable": 16601,
-        "Kinsta": 14207,
+        "Kinsta": 14209,
         "SiteGround": 8545,
         "Digital Ocean": 8410,
-        "Hostinger": 6980,
+        "Hostinger": 6981,
         "Bluehost": 5014,
         "GoDaddy": 2057,
         "OVH": 1921,
         "BigScoots": 1583,
-        "Namecheap": 1302,
+        "Namecheap": 1303,
         "Liquid Web": 1023,
         "WordPress.com": 927,
         "GridPane": 840,
