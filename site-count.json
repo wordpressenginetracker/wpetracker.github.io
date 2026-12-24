@@ -1,6 +1,16 @@
 {
-    "siteCount": 210031,
+    "siteCount": 210044,
     "recentlyMoved": [
+        {
+            "domain_name": "www.falastini.tv",
+            "destination": "Hostinger",
+            "date": "2026-12-24 07:44:37"
+        },
+        {
+            "domain_name": "fontaine-lumber.com",
+            "destination": "Hostinger",
+            "date": "2026-12-24 07:20:04"
+        },
         {
             "domain_name": "esprimi.eu",
             "destination": "Hostinger",
@@ -487,19 +497,9 @@
             "date": "2026-12-23 07:59:27"
         },
         {
-            "domain_name": "algae-products.com",
-            "destination": "Hostinger",
-            "date": "2026-12-23 07:35:05"
-        },
-        {
             "domain_name": "qarto.com",
             "destination": "SiteGround",
             "date": "2026-12-23 07:28:02"
-        },
-        {
-            "domain_name": "sugacane.uk",
-            "destination": "Kinsta",
-            "date": "2026-12-23 05:07:04"
         }
     ],
     "dailyMovedStat": {
@@ -1333,7 +1333,7 @@
         "Kinsta": 14225,
         "SiteGround": 8548,
         "Digital Ocean": 8413,
-        "Hostinger": 6991,
+        "Hostinger": 6993,
         "Bluehost": 5015,
         "GoDaddy": 2060,
         "OVH": 1925,
