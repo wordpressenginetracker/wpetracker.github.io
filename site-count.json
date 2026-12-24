@@ -1,6 +1,11 @@
 {
-    "siteCount": 210007,
+    "siteCount": 210010,
     "recentlyMoved": [
+        {
+            "domain_name": "welshsweets.co.uk",
+            "destination": "Kinsta",
+            "date": "2026-12-24 01:15:43"
+        },
         {
             "domain_name": "autoinsurenow.com",
             "destination": "Namecheap",
@@ -495,11 +500,6 @@
             "domain_name": "insura4you.com",
             "destination": "Hostinger",
             "date": "2026-12-23 04:00:55"
-        },
-        {
-            "domain_name": "pipingsystemsins.com",
-            "destination": "Hostinger",
-            "date": "2026-12-23 03:24:30"
         }
     ],
     "dailyMovedStat": {
@@ -1330,7 +1330,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16618,
-        "Kinsta": 14222,
+        "Kinsta": 14223,
         "SiteGround": 8548,
         "Digital Ocean": 8413,
         "Hostinger": 6990,
