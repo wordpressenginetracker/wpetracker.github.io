@@ -1,6 +1,11 @@
 {
-    "siteCount": 210028,
+    "siteCount": 210031,
     "recentlyMoved": [
+        {
+            "domain_name": "esprimi.eu",
+            "destination": "Hostinger",
+            "date": "2026-12-24 05:24:25"
+        },
         {
             "domain_name": "miguelslawncareandlandscape.com",
             "destination": "Namecheap",
@@ -495,11 +500,6 @@
             "domain_name": "sugacane.uk",
             "destination": "Kinsta",
             "date": "2026-12-23 05:07:04"
-        },
-        {
-            "domain_name": "subdecay.com",
-            "destination": "Kinsta",
-            "date": "2026-12-23 04:28:25"
         }
     ],
     "dailyMovedStat": {
@@ -1333,7 +1333,7 @@
         "Kinsta": 14225,
         "SiteGround": 8548,
         "Digital Ocean": 8413,
-        "Hostinger": 6990,
+        "Hostinger": 6991,
         "Bluehost": 5015,
         "GoDaddy": 2060,
         "OVH": 1925,
