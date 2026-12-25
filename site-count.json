@@ -1,6 +1,11 @@
 {
-    "siteCount": 210317,
+    "siteCount": 210332,
     "recentlyMoved": [
+        {
+            "domain_name": "hotelakumalcaribe.com",
+            "destination": "Hostinger",
+            "date": "2026-12-24 23:39:20"
+        },
         {
             "domain_name": "www.thatcompany.com",
             "destination": "Hostinger",
@@ -470,11 +475,6 @@
             "domain_name": "sarafrandina.com",
             "destination": "Kinsta",
             "date": "2026-12-23 20:09:57"
-        },
-        {
-            "domain_name": "project-cornerstone.org",
-            "destination": "GridPane",
-            "date": "2026-12-23 20:08:03"
         },
         {
             "domain_name": "hwco.us",
@@ -1331,10 +1331,10 @@
     },
     "topDestinationHosts": {
         "Pressable": 16632,
-        "Kinsta": 14238,
+        "Kinsta": 14239,
         "SiteGround": 8548,
         "Digital Ocean": 8422,
-        "Hostinger": 7003,
+        "Hostinger": 7004,
         "Bluehost": 5017,
         "GoDaddy": 2061,
         "OVH": 1926,
