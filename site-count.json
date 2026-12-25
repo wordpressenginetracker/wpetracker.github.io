@@ -1,6 +1,21 @@
 {
-    "siteCount": 210363,
+    "siteCount": 210376,
     "recentlyMoved": [
+        {
+            "domain_name": "satorimethodacademy.com",
+            "destination": "Kinsta",
+            "date": "2026-12-25 08:36:06"
+        },
+        {
+            "domain_name": "satorimethod.com",
+            "destination": "Kinsta",
+            "date": "2026-12-25 08:36:06"
+        },
+        {
+            "domain_name": "reignxt.com",
+            "destination": "Digital Ocean",
+            "date": "2026-12-25 08:21:53"
+        },
         {
             "domain_name": "villagewaterfilters.org",
             "destination": "Namecheap",
@@ -472,29 +487,14 @@
             "date": "2026-12-23 20:57:14"
         },
         {
-            "domain_name": "bouldenbrothers.com",
-            "destination": "Kinsta",
-            "date": "2026-12-23 20:45:15"
-        },
-        {
             "domain_name": "staceybphotography.com",
             "destination": "BigScoots",
             "date": "2026-12-23 20:20:09"
         },
         {
-            "domain_name": "scitec.com",
-            "destination": "Kinsta",
-            "date": "2026-12-23 20:18:22"
-        },
-        {
             "domain_name": "www.preferredroofingmn.com",
             "destination": "Kinsta",
             "date": "2026-12-23 20:16:46"
-        },
-        {
-            "domain_name": "sarafrandina.com",
-            "destination": "Kinsta",
-            "date": "2026-12-23 20:09:57"
         },
         {
             "domain_name": "jessicayahnphotography.com",
@@ -1331,9 +1331,9 @@
     },
     "topDestinationHosts": {
         "Pressable": 16632,
-        "Kinsta": 14239,
+        "Kinsta": 14241,
         "SiteGround": 8548,
-        "Digital Ocean": 8423,
+        "Digital Ocean": 8424,
         "Hostinger": 7004,
         "Bluehost": 5017,
         "GoDaddy": 2061,
