@@ -1,6 +1,11 @@
 {
-    "siteCount": 210376,
+    "siteCount": 210385,
     "recentlyMoved": [
+        {
+            "domain_name": "lucysaysido.com",
+            "destination": "Kinsta",
+            "date": "2026-12-25 09:01:08"
+        },
         {
             "domain_name": "satorimethodacademy.com",
             "destination": "Kinsta",
@@ -495,11 +500,6 @@
             "domain_name": "www.preferredroofingmn.com",
             "destination": "Kinsta",
             "date": "2026-12-23 20:16:46"
-        },
-        {
-            "domain_name": "jessicayahnphotography.com",
-            "destination": "Bluehost",
-            "date": "2026-12-23 19:51:49"
         }
     ],
     "dailyMovedStat": {
@@ -1331,7 +1331,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16632,
-        "Kinsta": 14241,
+        "Kinsta": 14242,
         "SiteGround": 8548,
         "Digital Ocean": 8424,
         "Hostinger": 7004,
