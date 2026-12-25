@@ -1,6 +1,21 @@
 {
-    "siteCount": 210458,
+    "siteCount": 210473,
     "recentlyMoved": [
+        {
+            "domain_name": "doodleburger.icatchgroup.dev",
+            "destination": "Kinsta",
+            "date": "2026-12-25 17:37:08"
+        },
+        {
+            "domain_name": "juztinreyesphotography.com",
+            "destination": "Namecheap",
+            "date": "2026-12-25 16:45:58"
+        },
+        {
+            "domain_name": "lawzebra.com",
+            "destination": "GoDaddy",
+            "date": "2026-12-25 16:38:19"
+        },
         {
             "domain_name": "whimsyandwandertravel.com",
             "destination": "BigScoots",
@@ -465,21 +480,6 @@
             "domain_name": "jennisummerstudios.com",
             "destination": "BigScoots",
             "date": "2026-12-24 12:28:27"
-        },
-        {
-            "domain_name": "rhianonpaige.com",
-            "destination": "BigScoots",
-            "date": "2026-12-24 12:18:32"
-        },
-        {
-            "domain_name": "anthemssl.com",
-            "destination": "Hostinger",
-            "date": "2026-12-24 12:18:09"
-        },
-        {
-            "domain_name": "premierplasticsnj.com",
-            "destination": "Hostinger",
-            "date": "2026-12-24 12:17:08"
         },
         {
             "domain_name": "incarephysicians.com",
@@ -1331,15 +1331,15 @@
     },
     "topDestinationHosts": {
         "Pressable": 16634,
-        "Kinsta": 14242,
+        "Kinsta": 14243,
         "SiteGround": 8548,
         "Digital Ocean": 8427,
         "Hostinger": 7006,
         "Bluehost": 5017,
-        "GoDaddy": 2061,
+        "GoDaddy": 2062,
         "OVH": 1926,
         "BigScoots": 1649,
-        "Namecheap": 1315,
+        "Namecheap": 1316,
         "Liquid Web": 1025,
         "WordPress.com": 927,
         "GridPane": 843,
