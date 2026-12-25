@@ -1,6 +1,21 @@
 {
-    "siteCount": 210502,
+    "siteCount": 210513,
     "recentlyMoved": [
+        {
+            "domain_name": "zion-company.com",
+            "destination": "WordPress.com",
+            "date": "2026-12-25 20:59:31"
+        },
+        {
+            "domain_name": "sunshinerentalflorida.icatchgroup.dev",
+            "destination": "Kinsta",
+            "date": "2026-12-25 20:37:37"
+        },
+        {
+            "domain_name": "team-80.com",
+            "destination": "Kinsta",
+            "date": "2026-12-25 20:29:17"
+        },
         {
             "domain_name": "precision-constructionsd.icatchgroup.dev",
             "destination": "Kinsta",
@@ -462,11 +477,6 @@
             "date": "2026-12-24 13:12:10"
         },
         {
-            "domain_name": "cmillsinsurance.com",
-            "destination": "Pressable",
-            "date": "2026-12-24 13:12:10"
-        },
-        {
             "domain_name": "uneekdpicshun.com",
             "destination": "BigScoots",
             "date": "2026-12-24 13:03:38"
@@ -482,11 +492,6 @@
             "date": "2026-12-24 12:54:28"
         },
         {
-            "domain_name": "stay-nh.com",
-            "destination": "Kinsta",
-            "date": "2026-12-24 12:49:40"
-        },
-        {
             "domain_name": "taylorhassebroek.com",
             "destination": "BigScoots",
             "date": "2026-12-24 12:48:42"
@@ -495,11 +500,6 @@
             "domain_name": "lizstewartphoto.com",
             "destination": "BigScoots",
             "date": "2026-12-24 12:42:06"
-        },
-        {
-            "domain_name": "kaylafrizzellphotography.com",
-            "destination": "BigScoots",
-            "date": "2026-12-24 12:29:29"
         }
     ],
     "dailyMovedStat": {
@@ -1331,7 +1331,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16634,
-        "Kinsta": 14246,
+        "Kinsta": 14248,
         "SiteGround": 8548,
         "Digital Ocean": 8430,
         "Hostinger": 7006,
@@ -1341,7 +1341,7 @@
         "BigScoots": 1649,
         "Namecheap": 1316,
         "Liquid Web": 1025,
-        "WordPress.com": 928,
+        "WordPress.com": 929,
         "GridPane": 843,
         "InMotion Hosting": 709,
         "IONOS": 644,
