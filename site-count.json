@@ -1,6 +1,16 @@
 {
-    "siteCount": 210513,
+    "siteCount": 210523,
     "recentlyMoved": [
+        {
+            "domain_name": "www.discofries.com",
+            "destination": "Namecheap",
+            "date": "2026-12-25 23:56:48"
+        },
+        {
+            "domain_name": "harmonydentalstudio.com",
+            "destination": "Pressable",
+            "date": "2026-12-25 23:50:32"
+        },
         {
             "domain_name": "zion-company.com",
             "destination": "WordPress.com",
@@ -465,16 +475,6 @@
             "domain_name": "moodywatercolors.com",
             "destination": "BigScoots",
             "date": "2026-12-24 13:16:05"
-        },
-        {
-            "domain_name": "lesliecarr.com",
-            "destination": "Hostinger",
-            "date": "2026-12-24 13:12:10"
-        },
-        {
-            "domain_name": "cnwosuphoto.com",
-            "destination": "BigScoots",
-            "date": "2026-12-24 13:12:10"
         },
         {
             "domain_name": "uneekdpicshun.com",
@@ -1331,7 +1331,7 @@
         "2026-12-25": "210513"
     },
     "topDestinationHosts": {
-        "Pressable": 16634,
+        "Pressable": 16635,
         "Kinsta": 14248,
         "SiteGround": 8548,
         "Digital Ocean": 8430,
@@ -1340,7 +1340,7 @@
         "GoDaddy": 2062,
         "OVH": 1926,
         "BigScoots": 1649,
-        "Namecheap": 1316,
+        "Namecheap": 1317,
         "Liquid Web": 1025,
         "WordPress.com": 929,
         "GridPane": 843,
