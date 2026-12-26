@@ -1,6 +1,11 @@
 {
-    "siteCount": 210528,
+    "siteCount": 210530,
     "recentlyMoved": [
+        {
+            "domain_name": "nycflooringgroup.com",
+            "destination": "GoDaddy",
+            "date": "2026-12-26 01:16:44"
+        },
         {
             "domain_name": "tennesseeannuityrates.com",
             "destination": "Digital Ocean",
@@ -495,11 +500,6 @@
             "domain_name": "endsoftheearthtravel.org",
             "destination": "OVH",
             "date": "2026-12-24 12:54:44"
-        },
-        {
-            "domain_name": "donbasile.com",
-            "destination": "Hostinger",
-            "date": "2026-12-24 12:54:28"
         }
     ],
     "dailyMovedStat": {
@@ -1337,7 +1337,7 @@
         "Digital Ocean": 8432,
         "Hostinger": 7006,
         "Bluehost": 5017,
-        "GoDaddy": 2062,
+        "GoDaddy": 2063,
         "OVH": 1926,
         "BigScoots": 1649,
         "Namecheap": 1318,
