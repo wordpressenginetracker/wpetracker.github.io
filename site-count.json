@@ -1,6 +1,16 @@
 {
-    "siteCount": 210625,
+    "siteCount": 210636,
     "recentlyMoved": [
+        {
+            "domain_name": "thetrainingexpress.ca",
+            "destination": "Hostinger",
+            "date": "2026-12-27 01:23:39"
+        },
+        {
+            "domain_name": "sinoglow.com",
+            "destination": "Kinsta",
+            "date": "2026-12-27 00:02:01"
+        },
         {
             "domain_name": "internationalmetabolomicssociety.com",
             "destination": "OVH",
@@ -490,16 +500,6 @@
             "domain_name": "whimsydayphotography.com",
             "destination": "BigScoots",
             "date": "2026-12-24 13:42:12"
-        },
-        {
-            "domain_name": "verenalippert.de",
-            "destination": "BigScoots",
-            "date": "2026-12-24 13:41:10"
-        },
-        {
-            "domain_name": "endsoftheearthtravel.org",
-            "destination": "OVH",
-            "date": "2026-12-24 12:54:44"
         }
     ],
     "dailyMovedStat": {
@@ -1333,10 +1333,10 @@
     },
     "topDestinationHosts": {
         "Pressable": 16635,
-        "Kinsta": 14248,
+        "Kinsta": 14249,
         "SiteGround": 8548,
         "Digital Ocean": 8432,
-        "Hostinger": 7007,
+        "Hostinger": 7008,
         "Bluehost": 5017,
         "GoDaddy": 2064,
         "OVH": 1927,
