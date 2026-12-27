@@ -1,6 +1,11 @@
 {
-    "siteCount": 210636,
+    "siteCount": 210639,
     "recentlyMoved": [
+        {
+            "domain_name": "tamgusa.com",
+            "destination": "GoDaddy",
+            "date": "2026-12-27 04:10:19"
+        },
         {
             "domain_name": "thetrainingexpress.ca",
             "destination": "Hostinger",
@@ -495,11 +500,6 @@
             "domain_name": "adaandivy.com.au",
             "destination": "BigScoots",
             "date": "2026-12-24 15:22:33"
-        },
-        {
-            "domain_name": "whimsydayphotography.com",
-            "destination": "BigScoots",
-            "date": "2026-12-24 13:42:12"
         }
     ],
     "dailyMovedStat": {
@@ -1338,7 +1338,7 @@
         "Digital Ocean": 8432,
         "Hostinger": 7008,
         "Bluehost": 5017,
-        "GoDaddy": 2064,
+        "GoDaddy": 2065,
         "OVH": 1927,
         "BigScoots": 1649,
         "Namecheap": 1318,
