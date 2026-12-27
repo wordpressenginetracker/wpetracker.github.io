@@ -1,6 +1,11 @@
 {
-    "siteCount": 210741,
+    "siteCount": 210750,
     "recentlyMoved": [
+        {
+            "domain_name": "medisums.com",
+            "destination": "WordPress.com",
+            "date": "2026-12-27 21:25:51"
+        },
         {
             "domain_name": "privatemedicalpracticedevelopers.com",
             "destination": "WordPress.com",
@@ -495,11 +500,6 @@
             "domain_name": "www.amesouth.com",
             "destination": "Pressable",
             "date": "2026-12-24 15:23:49"
-        },
-        {
-            "domain_name": "adamtoporek.com",
-            "destination": "Hostinger",
-            "date": "2026-12-24 15:22:33"
         }
     ],
     "dailyMovedStat": {
@@ -1343,7 +1343,7 @@
         "BigScoots": 1649,
         "Namecheap": 1318,
         "Liquid Web": 1025,
-        "WordPress.com": 930,
+        "WordPress.com": 931,
         "GridPane": 843,
         "InMotion Hosting": 709,
         "IONOS": 644,
