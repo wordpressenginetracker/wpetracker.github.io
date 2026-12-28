@@ -1,6 +1,11 @@
 {
-    "siteCount": 210796,
+    "siteCount": 210799,
     "recentlyMoved": [
+        {
+            "domain_name": "christbytheseanb.org",
+            "destination": "Hostinger",
+            "date": "2026-12-28 04:22:43"
+        },
         {
             "domain_name": "thepetpoopeople.org",
             "destination": "WordPress.com",
@@ -495,11 +500,6 @@
             "domain_name": "automobealsvalet.com",
             "destination": "Hostinger",
             "date": "2026-12-24 15:40:26"
-        },
-        {
-            "domain_name": "www.roberttaylorgroup.com",
-            "destination": "Pressable",
-            "date": "2026-12-24 15:38:26"
         }
     ],
     "dailyMovedStat": {
@@ -1337,7 +1337,7 @@
         "Kinsta": 14250,
         "SiteGround": 8549,
         "Digital Ocean": 8432,
-        "Hostinger": 7012,
+        "Hostinger": 7013,
         "Bluehost": 5017,
         "GoDaddy": 2065,
         "OVH": 1927,
