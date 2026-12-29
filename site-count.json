@@ -1,6 +1,11 @@
 {
-    "siteCount": 210932,
+    "siteCount": 210936,
     "recentlyMoved": [
+        {
+            "domain_name": "www.rossmannlaw.com",
+            "destination": "Kinsta",
+            "date": "2026-12-29 03:36:32"
+        },
         {
             "domain_name": "carlikefilm.com",
             "destination": "WordPress.com",
@@ -495,11 +500,6 @@
             "domain_name": "corefittx.com",
             "destination": "BigScoots",
             "date": "2026-12-24 16:26:37"
-        },
-        {
-            "domain_name": "www.speakmanagency.com",
-            "destination": "Pressable",
-            "date": "2026-12-24 16:21:13"
         }
     ],
     "dailyMovedStat": {
@@ -1335,7 +1335,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16636,
-        "Kinsta": 14250,
+        "Kinsta": 14251,
         "SiteGround": 8549,
         "Digital Ocean": 8437,
         "Hostinger": 7016,
