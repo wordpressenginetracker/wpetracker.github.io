@@ -1,6 +1,11 @@
 {
-    "siteCount": 211200,
+    "siteCount": 211207,
     "recentlyMoved": [
+        {
+            "domain_name": "medicalterminologyblog.com",
+            "destination": "Hostinger",
+            "date": "2026-12-30 05:21:48"
+        },
         {
             "domain_name": "sellmylifeinsurancepolicy.com",
             "destination": "Kinsta",
@@ -495,11 +500,6 @@
             "domain_name": "www.twistkreativ.com",
             "destination": "Namecheap",
             "date": "2026-12-26 00:21:39"
-        },
-        {
-            "domain_name": "harmonydentalstudio.com",
-            "destination": "Pressable",
-            "date": "2026-12-25 23:50:32"
         }
     ],
     "dailyMovedStat": {
@@ -1336,10 +1336,10 @@
     },
     "topDestinationHosts": {
         "Pressable": 16643,
-        "Kinsta": 14266,
+        "Kinsta": 14267,
         "SiteGround": 8549,
         "Digital Ocean": 8443,
-        "Hostinger": 7023,
+        "Hostinger": 7024,
         "Bluehost": 5022,
         "GoDaddy": 2065,
         "OVH": 1930,
