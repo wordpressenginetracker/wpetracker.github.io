@@ -1,6 +1,11 @@
 {
-    "siteCount": 211273,
+    "siteCount": 211295,
     "recentlyMoved": [
+        {
+            "domain_name": "cciquebec.ca",
+            "destination": "Digital Ocean",
+            "date": "2026-12-30 12:43:41"
+        },
         {
             "domain_name": "seniorlivingadvisornj.com",
             "destination": "InMotion Hosting",
@@ -495,11 +500,6 @@
             "domain_name": "privatemedicalpracticedevelopers.com",
             "destination": "WordPress.com",
             "date": "2026-12-27 19:54:29"
-        },
-        {
-            "domain_name": "sarcomatrix.com",
-            "destination": "Hostinger",
-            "date": "2026-12-27 16:31:17"
         }
     ],
     "dailyMovedStat": {
@@ -1336,9 +1336,9 @@
     },
     "topDestinationHosts": {
         "Pressable": 16644,
-        "Kinsta": 14268,
+        "Kinsta": 14269,
         "SiteGround": 8549,
-        "Digital Ocean": 8444,
+        "Digital Ocean": 8445,
         "Hostinger": 7024,
         "Bluehost": 5022,
         "GoDaddy": 2065,
@@ -1348,7 +1348,7 @@
         "Liquid Web": 1026,
         "WordPress.com": 936,
         "GridPane": 844,
-        "InMotion Hosting": 709,
+        "InMotion Hosting": 710,
         "IONOS": 645,
         "Hetzner Online": 616,
         "DreamHost": 614,
