@@ -1,6 +1,21 @@
 {
-    "siteCount": 211224,
+    "siteCount": 211238,
     "recentlyMoved": [
+        {
+            "domain_name": "experina.nl",
+            "destination": "Hetzner Online",
+            "date": "2026-12-30 09:48:37"
+        },
+        {
+            "domain_name": "lifefunpurpose.com",
+            "destination": "Namecheap",
+            "date": "2026-12-30 09:06:08"
+        },
+        {
+            "domain_name": "coaches.highestselfinstitute.com",
+            "destination": "Kinsta",
+            "date": "2026-12-30 08:47:37"
+        },
         {
             "domain_name": "belowtwo.co.uk",
             "destination": "WordPress.com",
@@ -485,21 +500,6 @@
             "domain_name": "agroimperial.com.br",
             "destination": "Hostinger",
             "date": "2026-12-26 16:00:30"
-        },
-        {
-            "domain_name": "212paint.com",
-            "destination": "GoDaddy",
-            "date": "2026-12-26 03:18:31"
-        },
-        {
-            "domain_name": "nycflooringgroup.com",
-            "destination": "GoDaddy",
-            "date": "2026-12-26 01:16:44"
-        },
-        {
-            "domain_name": "tennesseeannuityrates.com",
-            "destination": "Digital Ocean",
-            "date": "2026-12-26 00:49:33"
         }
     ],
     "dailyMovedStat": {
@@ -1336,7 +1336,7 @@
     },
     "topDestinationHosts": {
         "Pressable": 16643,
-        "Kinsta": 14267,
+        "Kinsta": 14268,
         "SiteGround": 8549,
         "Digital Ocean": 8443,
         "Hostinger": 7024,
@@ -1344,7 +1344,7 @@
         "GoDaddy": 2065,
         "OVH": 1930,
         "BigScoots": 1672,
-        "Namecheap": 1325,
+        "Namecheap": 1326,
         "Liquid Web": 1026,
         "WordPress.com": 936,
         "GridPane": 843,
