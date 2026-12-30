@@ -1,6 +1,11 @@
 {
-    "siteCount": 211295,
+    "siteCount": 211299,
     "recentlyMoved": [
+        {
+            "domain_name": "wayah.com",
+            "destination": "Pressable",
+            "date": "2026-12-30 13:37:07"
+        },
         {
             "domain_name": "cciquebec.ca",
             "destination": "Digital Ocean",
@@ -495,11 +500,6 @@
             "domain_name": "medisums.com",
             "destination": "WordPress.com",
             "date": "2026-12-27 21:25:51"
-        },
-        {
-            "domain_name": "privatemedicalpracticedevelopers.com",
-            "destination": "WordPress.com",
-            "date": "2026-12-27 19:54:29"
         }
     ],
     "dailyMovedStat": {
@@ -1335,7 +1335,7 @@
         "2026-12-29": "211161"
     },
     "topDestinationHosts": {
-        "Pressable": 16644,
+        "Pressable": 16645,
         "Kinsta": 14269,
         "SiteGround": 8549,
         "Digital Ocean": 8445,
