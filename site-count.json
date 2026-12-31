@@ -1,6 +1,21 @@
 {
-    "siteCount": 211525,
+    "siteCount": 211537,
     "recentlyMoved": [
+        {
+            "domain_name": "live.agency",
+            "destination": "Hostinger",
+            "date": "2026-12-31 04:47:44"
+        },
+        {
+            "domain_name": "cowrk.club",
+            "destination": "SiteGround",
+            "date": "2026-12-31 04:41:52"
+        },
+        {
+            "domain_name": "jonesbarn.com",
+            "destination": "Namecheap",
+            "date": "2026-12-31 04:22:05"
+        },
         {
             "domain_name": "wildesparrow.com",
             "destination": "Bluehost",
@@ -467,11 +482,6 @@
             "date": "2026-12-29 17:09:02"
         },
         {
-            "domain_name": "lastingmemoriesbylarissa.com",
-            "destination": "BigScoots",
-            "date": "2026-12-29 17:07:13"
-        },
-        {
             "domain_name": "elizabethgould.com",
             "destination": "BigScoots",
             "date": "2026-12-29 17:00:23"
@@ -490,16 +500,6 @@
             "domain_name": "yourguardianroofer.com",
             "destination": "Kinsta",
             "date": "2026-12-29 16:52:15"
-        },
-        {
-            "domain_name": "tcorthodoxchurch.com",
-            "destination": "Bluehost",
-            "date": "2026-12-29 16:34:08"
-        },
-        {
-            "domain_name": "coworkingvancouver.ca",
-            "destination": "Bluehost",
-            "date": "2026-12-29 16:27:25"
         }
     ],
     "dailyMovedStat": {
@@ -1338,14 +1338,14 @@
     "topDestinationHosts": {
         "Pressable": 16653,
         "Kinsta": 14278,
-        "SiteGround": 8549,
+        "SiteGround": 8550,
         "Digital Ocean": 8451,
-        "Hostinger": 7028,
+        "Hostinger": 7029,
         "Bluehost": 5026,
         "GoDaddy": 2069,
         "OVH": 1930,
         "BigScoots": 1689,
-        "Namecheap": 1329,
+        "Namecheap": 1330,
         "Liquid Web": 1026,
         "WordPress.com": 937,
         "GridPane": 844,
