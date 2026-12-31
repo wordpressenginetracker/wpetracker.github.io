@@ -1,6 +1,11 @@
 {
-    "siteCount": 211516,
+    "siteCount": 211525,
     "recentlyMoved": [
+        {
+            "domain_name": "wildesparrow.com",
+            "destination": "Bluehost",
+            "date": "2026-12-31 03:41:32"
+        },
         {
             "domain_name": "www.z-best.ca",
             "destination": "GoDaddy",
@@ -485,11 +490,6 @@
             "domain_name": "yourguardianroofer.com",
             "destination": "Kinsta",
             "date": "2026-12-29 16:52:15"
-        },
-        {
-            "domain_name": "cillatucksonphotography.com",
-            "destination": "BigScoots",
-            "date": "2026-12-29 16:39:21"
         },
         {
             "domain_name": "tcorthodoxchurch.com",
@@ -1341,7 +1341,7 @@
         "SiteGround": 8549,
         "Digital Ocean": 8451,
         "Hostinger": 7028,
-        "Bluehost": 5025,
+        "Bluehost": 5026,
         "GoDaddy": 2069,
         "OVH": 1930,
         "BigScoots": 1689,
