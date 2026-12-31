@@ -1,10 +1,40 @@
 {
-    "siteCount": 211659,
+    "siteCount": 211693,
     "recentlyMoved": [
+        {
+            "domain_name": "theglasshouse.xyz",
+            "destination": "Hostinger",
+            "date": "2026-12-31 16:52:28"
+        },
+        {
+            "domain_name": "mission-controls.com",
+            "destination": "Pressable",
+            "date": "2026-12-31 16:49:24"
+        },
+        {
+            "domain_name": "minnaandthecanineclub.com",
+            "destination": "Digital Ocean",
+            "date": "2026-12-31 16:48:51"
+        },
+        {
+            "domain_name": "tshoteladvisors.com",
+            "destination": "Pressable",
+            "date": "2026-12-31 16:41:59"
+        },
+        {
+            "domain_name": "lucyrosestudios.co.uk",
+            "destination": "BigScoots",
+            "date": "2026-12-31 16:41:46"
+        },
         {
             "domain_name": "beckerthreesixty.com",
             "destination": "Hostinger",
             "date": "2026-12-31 16:27:53"
+        },
+        {
+            "domain_name": "www.puritywellnesscenter.com",
+            "destination": "Kinsta",
+            "date": "2026-12-31 16:25:01"
         },
         {
             "domain_name": "hotel-leitgebhof.at",
@@ -467,39 +497,9 @@
             "date": "2026-12-30 12:11:06"
         },
         {
-            "domain_name": "grovestudios.space",
-            "destination": "Digital Ocean",
-            "date": "2026-12-30 12:09:11"
-        },
-        {
-            "domain_name": "www.985jackfm.com",
-            "destination": "DreamHost",
-            "date": "2026-12-30 12:06:50"
-        },
-        {
             "domain_name": "www.lscomfort.com",
             "destination": "Kinsta",
             "date": "2026-12-30 11:54:13"
-        },
-        {
-            "domain_name": "appleins.net",
-            "destination": "Pressable",
-            "date": "2026-12-30 11:53:31"
-        },
-        {
-            "domain_name": "amandaantonetti.com",
-            "destination": "BigScoots",
-            "date": "2026-12-30 11:48:48"
-        },
-        {
-            "domain_name": "experina.nl",
-            "destination": "Hetzner Online",
-            "date": "2026-12-30 09:48:37"
-        },
-        {
-            "domain_name": "lifefunpurpose.com",
-            "destination": "Namecheap",
-            "date": "2026-12-30 09:06:08"
         }
     ],
     "dailyMovedStat": {
@@ -1336,15 +1336,15 @@
         "2026-12-30": "211485"
     },
     "topDestinationHosts": {
-        "Pressable": 16654,
-        "Kinsta": 14284,
+        "Pressable": 16656,
+        "Kinsta": 14285,
         "SiteGround": 8551,
-        "Digital Ocean": 8454,
-        "Hostinger": 7032,
+        "Digital Ocean": 8456,
+        "Hostinger": 7033,
         "Bluehost": 5027,
         "GoDaddy": 2069,
         "OVH": 1931,
-        "BigScoots": 1702,
+        "BigScoots": 1704,
         "Namecheap": 1333,
         "Liquid Web": 1026,
         "WordPress.com": 938,
