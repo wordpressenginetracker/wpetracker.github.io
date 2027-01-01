@@ -1,6 +1,11 @@
 {
-    "siteCount": 212017,
+    "siteCount": 212033,
     "recentlyMoved": [
+        {
+            "domain_name": "kmbq.com",
+            "destination": "Digital Ocean",
+            "date": "2027-01-01 20:58:10"
+        },
         {
             "domain_name": "www.naturalhealthalsip.com",
             "destination": "Kinsta",
@@ -495,11 +500,6 @@
             "domain_name": "lauryndenenno.com",
             "destination": "BigScoots",
             "date": "2026-12-31 12:11:41"
-        },
-        {
-            "domain_name": "autoship.cloud",
-            "destination": "Digital Ocean",
-            "date": "2026-12-31 11:38:19"
         }
     ],
     "dailyMovedStat": {
@@ -1338,9 +1338,9 @@
     },
     "topDestinationHosts": {
         "Pressable": 16660,
-        "Kinsta": 14288,
+        "Kinsta": 14289,
         "SiteGround": 8551,
-        "Digital Ocean": 8472,
+        "Digital Ocean": 8473,
         "Hostinger": 7036,
         "Bluehost": 5028,
         "GoDaddy": 2073,
