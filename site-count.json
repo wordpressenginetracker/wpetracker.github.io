@@ -1,6 +1,26 @@
 {
-    "siteCount": 211981,
+    "siteCount": 212017,
     "recentlyMoved": [
+        {
+            "domain_name": "www.naturalhealthalsip.com",
+            "destination": "Kinsta",
+            "date": "2027-01-01 20:28:31"
+        },
+        {
+            "domain_name": "belgianshoes.com",
+            "destination": "Hostinger",
+            "date": "2027-01-01 20:14:01"
+        },
+        {
+            "domain_name": "1023kcrx.com",
+            "destination": "Digital Ocean",
+            "date": "2027-01-01 19:38:40"
+        },
+        {
+            "domain_name": "921bob.com",
+            "destination": "Digital Ocean",
+            "date": "2027-01-01 19:06:45"
+        },
         {
             "domain_name": "nemphosbraue.com",
             "destination": "Hostinger",
@@ -477,29 +497,9 @@
             "date": "2026-12-31 12:11:41"
         },
         {
-            "domain_name": "amethysteventproductions.com",
-            "destination": "BigScoots",
-            "date": "2026-12-31 11:57:04"
-        },
-        {
-            "domain_name": "pushpages.co.uk",
-            "destination": "Digital Ocean",
-            "date": "2026-12-31 11:42:36"
-        },
-        {
             "domain_name": "autoship.cloud",
             "destination": "Digital Ocean",
             "date": "2026-12-31 11:38:19"
-        },
-        {
-            "domain_name": "www.ams-planning.com",
-            "destination": "Kinsta",
-            "date": "2026-12-31 11:37:41"
-        },
-        {
-            "domain_name": "accessibilityresolved.com",
-            "destination": "Kinsta",
-            "date": "2026-12-31 11:25:31"
         }
     ],
     "dailyMovedStat": {
@@ -1338,10 +1338,10 @@
     },
     "topDestinationHosts": {
         "Pressable": 16660,
-        "Kinsta": 14287,
+        "Kinsta": 14288,
         "SiteGround": 8551,
-        "Digital Ocean": 8470,
-        "Hostinger": 7035,
+        "Digital Ocean": 8472,
+        "Hostinger": 7036,
         "Bluehost": 5028,
         "GoDaddy": 2073,
         "OVH": 1933,
@@ -1353,7 +1353,7 @@
         "InMotion Hosting": 710,
         "IONOS": 647,
         "Hetzner Online": 618,
-        "DreamHost": 615,
+        "DreamHost": 616,
         "Elementor Hosting": 585,
         "A2 Hosting": 498,
         "HostGator": 410
