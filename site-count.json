@@ -1,6 +1,31 @@
 {
-    "siteCount": 211797,
+    "siteCount": 211809,
     "recentlyMoved": [
+        {
+            "domain_name": "thedogwash.pet",
+            "destination": "IONOS",
+            "date": "2027-01-01 05:15:37"
+        },
+        {
+            "domain_name": "jervisbaylife.com.au",
+            "destination": "HostGator",
+            "date": "2027-01-01 04:47:26"
+        },
+        {
+            "domain_name": "cawire.com",
+            "destination": "HostGator",
+            "date": "2027-01-01 04:47:09"
+        },
+        {
+            "domain_name": "tudoopiq.com",
+            "destination": "Namecheap",
+            "date": "2027-01-01 04:43:56"
+        },
+        {
+            "domain_name": "mermedicine.com",
+            "destination": "Namecheap",
+            "date": "2027-01-01 04:39:54"
+        },
         {
             "domain_name": "autismrecoverysystem.com",
             "destination": "Namecheap",
@@ -457,11 +482,6 @@
             "date": "2026-12-30 16:48:19"
         },
         {
-            "domain_name": "kellyschusterphotography.com",
-            "destination": "BigScoots",
-            "date": "2026-12-30 16:47:10"
-        },
-        {
             "domain_name": "megfarrawayphotos.ca",
             "destination": "BigScoots",
             "date": "2026-12-30 16:44:15"
@@ -472,34 +492,14 @@
             "date": "2026-12-30 16:40:38"
         },
         {
-            "domain_name": "jumpleticsok.com",
-            "destination": "Digital Ocean",
-            "date": "2026-12-30 16:38:40"
-        },
-        {
             "domain_name": "yourexteriorpros.com",
             "destination": "Kinsta",
             "date": "2026-12-30 16:27:44"
         },
         {
-            "domain_name": "www.jamisonpest.com",
-            "destination": "Kinsta",
-            "date": "2026-12-30 16:27:25"
-        },
-        {
-            "domain_name": "soniagourliefineartphotography.com",
-            "destination": "BigScoots",
-            "date": "2026-12-30 16:19:15"
-        },
-        {
             "domain_name": "stoleelaw.com",
             "destination": "Hostinger",
             "date": "2026-12-30 16:13:00"
-        },
-        {
-            "domain_name": "ruiz.rocks",
-            "destination": "BigScoots",
-            "date": "2026-12-30 15:56:13"
         }
     ],
     "dailyMovedStat": {
@@ -1346,17 +1346,17 @@
         "GoDaddy": 2070,
         "OVH": 1931,
         "BigScoots": 1704,
-        "Namecheap": 1337,
+        "Namecheap": 1339,
         "Liquid Web": 1026,
         "WordPress.com": 938,
         "GridPane": 844,
         "InMotion Hosting": 710,
-        "IONOS": 645,
+        "IONOS": 646,
         "Hetzner Online": 617,
         "DreamHost": 614,
         "Elementor Hosting": 585,
         "A2 Hosting": 498,
-        "HostGator": 408
+        "HostGator": 410
     },
     "dailyTotalStat": {
         "2024-09-21": "745273",
