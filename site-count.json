@@ -1,6 +1,71 @@
 {
-    "siteCount": 211889,
+    "siteCount": 211938,
     "recentlyMoved": [
+        {
+            "domain_name": "jessanddoz.com",
+            "destination": "BigScoots",
+            "date": "2027-01-01 16:44:19"
+        },
+        {
+            "domain_name": "bobbipaidel.com",
+            "destination": "BigScoots",
+            "date": "2027-01-01 16:35:08"
+        },
+        {
+            "domain_name": "roxanadesign.com",
+            "destination": "BigScoots",
+            "date": "2027-01-01 16:31:08"
+        },
+        {
+            "domain_name": "replockmarketing.com",
+            "destination": "Kinsta",
+            "date": "2027-01-01 16:15:20"
+        },
+        {
+            "domain_name": "portraitsbytris.com",
+            "destination": "BigScoots",
+            "date": "2027-01-01 16:14:28"
+        },
+        {
+            "domain_name": "www.contrust.fi",
+            "destination": "Hetzner Online",
+            "date": "2027-01-01 16:13:08"
+        },
+        {
+            "domain_name": "angelawuerz.com",
+            "destination": "BigScoots",
+            "date": "2027-01-01 16:08:00"
+        },
+        {
+            "domain_name": "atlasgreene.com",
+            "destination": "BigScoots",
+            "date": "2027-01-01 16:02:45"
+        },
+        {
+            "domain_name": "patriotpdrtx.com",
+            "destination": "Digital Ocean",
+            "date": "2027-01-01 15:52:57"
+        },
+        {
+            "domain_name": "alongiinsurance.com",
+            "destination": "Pressable",
+            "date": "2027-01-01 15:52:45"
+        },
+        {
+            "domain_name": "fullnessinthefamily.com",
+            "destination": "BigScoots",
+            "date": "2027-01-01 15:41:43"
+        },
+        {
+            "domain_name": "havenandharbor.com",
+            "destination": "BigScoots",
+            "date": "2027-01-01 15:29:21"
+        },
+        {
+            "domain_name": "www.austinhi-tech.com",
+            "destination": "Kinsta",
+            "date": "2027-01-01 15:28:06"
+        },
         {
             "domain_name": "violetmartinezphoto.com",
             "destination": "BigScoots",
@@ -427,11 +492,6 @@
             "date": "2026-12-31 01:13:39"
         },
         {
-            "domain_name": "smarthomeexteriorsiowa.com",
-            "destination": "Namecheap",
-            "date": "2026-12-31 00:57:17"
-        },
-        {
             "domain_name": "lightsidefloats.com",
             "destination": "WordPress.com",
             "date": "2026-12-31 00:50:35"
@@ -440,66 +500,6 @@
             "domain_name": "www.wizardit.tech",
             "destination": "Kinsta",
             "date": "2026-12-31 00:49:08"
-        },
-        {
-            "domain_name": "www.blackbeltcommerce.com",
-            "destination": "Digital Ocean",
-            "date": "2026-12-31 00:09:14"
-        },
-        {
-            "domain_name": "redoakhospice.com",
-            "destination": "Digital Ocean",
-            "date": "2026-12-30 23:59:25"
-        },
-        {
-            "domain_name": "fuelledlife.com",
-            "destination": "GoDaddy",
-            "date": "2026-12-30 23:33:21"
-        },
-        {
-            "domain_name": "faisonz.net",
-            "destination": "Digital Ocean",
-            "date": "2026-12-30 21:38:49"
-        },
-        {
-            "domain_name": "onesourceroofinglansing.com",
-            "destination": "Namecheap",
-            "date": "2026-12-30 21:30:06"
-        },
-        {
-            "domain_name": "eatpokelove.com",
-            "destination": "Namecheap",
-            "date": "2026-12-30 21:24:01"
-        },
-        {
-            "domain_name": "doespeacockhave.com",
-            "destination": "Bluehost",
-            "date": "2026-12-30 21:04:01"
-        },
-        {
-            "domain_name": "cognistrength.com",
-            "destination": "Hostinger",
-            "date": "2026-12-30 20:39:34"
-        },
-        {
-            "domain_name": "thehireboost.com",
-            "destination": "Pressable",
-            "date": "2026-12-30 20:35:05"
-        },
-        {
-            "domain_name": "lilovfencing.com",
-            "destination": "Kinsta",
-            "date": "2026-12-30 20:29:45"
-        },
-        {
-            "domain_name": "themarandanrenea.com",
-            "destination": "Hostinger",
-            "date": "2026-12-30 20:27:15"
-        },
-        {
-            "domain_name": "www.justissoil.com",
-            "destination": "Pressable",
-            "date": "2026-12-30 20:05:12"
         }
     ],
     "dailyMovedStat": {
@@ -1337,22 +1337,22 @@
         "2026-12-31": "211763"
     },
     "topDestinationHosts": {
-        "Pressable": 16659,
-        "Kinsta": 14285,
+        "Pressable": 16660,
+        "Kinsta": 14287,
         "SiteGround": 8551,
-        "Digital Ocean": 8468,
+        "Digital Ocean": 8469,
         "Hostinger": 7033,
         "Bluehost": 5028,
         "GoDaddy": 2073,
         "OVH": 1931,
-        "BigScoots": 1708,
+        "BigScoots": 1715,
         "Namecheap": 1343,
         "Liquid Web": 1027,
         "WordPress.com": 938,
         "GridPane": 844,
         "InMotion Hosting": 710,
         "IONOS": 646,
-        "Hetzner Online": 617,
+        "Hetzner Online": 618,
         "DreamHost": 614,
         "Elementor Hosting": 585,
         "A2 Hosting": 498,
