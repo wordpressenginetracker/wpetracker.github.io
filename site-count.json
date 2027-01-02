@@ -1,6 +1,11 @@
 {
-    "siteCount": 212066,
+    "siteCount": 212077,
     "recentlyMoved": [
+        {
+            "domain_name": "fluorescentsignsinc.com",
+            "destination": "Namecheap",
+            "date": "2027-01-02 07:35:01"
+        },
         {
             "domain_name": "hipus.net",
             "destination": "Namecheap",
@@ -495,11 +500,6 @@
             "domain_name": "madelineeleanor.com",
             "destination": "BigScoots",
             "date": "2026-12-31 12:37:07"
-        },
-        {
-            "domain_name": "lauryndenenno.com",
-            "destination": "BigScoots",
-            "date": "2026-12-31 12:11:41"
         }
     ],
     "dailyMovedStat": {
@@ -1347,7 +1347,7 @@
         "GoDaddy": 2073,
         "OVH": 1933,
         "BigScoots": 1723,
-        "Namecheap": 1345,
+        "Namecheap": 1346,
         "Liquid Web": 1027,
         "WordPress.com": 938,
         "GridPane": 844,
