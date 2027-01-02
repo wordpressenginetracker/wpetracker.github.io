@@ -1,6 +1,11 @@
 {
-    "siteCount": 212040,
+    "siteCount": 212049,
     "recentlyMoved": [
+        {
+            "domain_name": "kdmc.agency",
+            "destination": "Hostinger",
+            "date": "2027-01-02 00:18:30"
+        },
         {
             "domain_name": "realestatephotographymn.com",
             "destination": "Namecheap",
@@ -475,11 +480,6 @@
             "domain_name": "lucishaw.com",
             "destination": "Bluehost",
             "date": "2026-12-31 12:53:00"
-        },
-        {
-            "domain_name": "ccahomecare.com",
-            "destination": "Kinsta",
-            "date": "2026-12-31 12:44:58"
         },
         {
             "domain_name": "melanieeatonphotography.com",
@@ -1342,7 +1342,7 @@
         "Kinsta": 14289,
         "SiteGround": 8551,
         "Digital Ocean": 8473,
-        "Hostinger": 7036,
+        "Hostinger": 7037,
         "Bluehost": 5028,
         "GoDaddy": 2073,
         "OVH": 1933,
